@@ -1,0 +1,80 @@
+2025/11/24 19:43:24 Kafka producer using brokers: [kafka:9092], topic: course_updates
+2025/11/24 19:43:24 Kafka consumer using brokers: [kafka:9092], topic: course_updates, group: course_notifier_group, strategy=fixed
+2025/11/24 19:43:24 Starting server on 0.0.0.0:8080 ...
+2025/11/24 19:45:10 LATENCY strategy=fixed ms=2996 course=MSc. Cybersecurity & Digital Forensics
+2025/11/24 19:45:10 LATENCY strategy=fixed ms=2835 course=Master of Computer Science
+2025/11/24 19:45:10 LATENCY strategy=fixed ms=2839 course=MSc. Cloud Computing & DevOps
+2025/11/24 19:45:10 LATENCY strategy=fixed ms=2785 course=PG Diploma in Cloud Administration
+2025/11/24 19:45:10 LATENCY strategy=fixed ms=2788 course=MSc. Artificial Intelligence & Data Science
+2025/11/24 19:45:10 LATENCY strategy=fixed ms=2723 course=MSc. Software Engineering
+2025/11/24 19:45:10 LATENCY strategy=fixed ms=2667 course=PG Diploma in Cybersecurity
+2025/11/24 19:45:10 LATENCY strategy=fixed ms=2615 course=PG Diploma in Big Data Analytics
+2025/11/24 19:45:10 LATENCY strategy=fixed ms=2467 course=BSc. Artificial Intelligence
+2025/11/24 19:45:10 LATENCY strategy=fixed ms=2413 course=Bachelor of Computer Science
+2025/11/24 19:45:10 LATENCY strategy=fixed ms=2340 course=PG Diploma in Full-Stack Web Development
+2025/11/24 19:45:10 LATENCY strategy=fixed ms=2243 course=BSc. Computer Networks & Security
+2025/11/24 19:45:10 LATENCY strategy=fixed ms=2145 course=Advanced Database Systems
+2025/11/24 19:45:10 LATENCY strategy=fixed ms=2050 course=Software Engineering Tech
+2025/11/24 19:45:10 LATENCY strategy=fixed ms=1951 course=Cloud Computing Specialist
+2025/11/24 19:45:10 LATENCY strategy=fixed ms=1871 course=Data Science & Analytics
+2025/11/24 19:45:10 LATENCY strategy=fixed ms=1320 course=Master of Computer Science
+2025/11/24 19:45:10 LATENCY strategy=fixed ms=1226 course=MSc. Cybersecurity & Digital Forensics
+2025/11/24 19:45:10 LATENCY strategy=fixed ms=1028 course=MSc. Software Engineering
+2025/11/24 19:45:11 LATENCY strategy=fixed ms=1555 course=PG Diploma in Cybersecurity
+2025/11/24 19:45:11 LATENCY strategy=fixed ms=1572 course=MSc. Cloud Computing & DevOps
+2025/11/24 19:45:11 LATENCY strategy=fixed ms=1491 course=MSc. Artificial Intelligence & Data Science
+2025/11/24 19:45:11 LATENCY strategy=fixed ms=1381 course=PG Diploma in Cloud Administration
+2025/11/24 19:45:11 LATENCY strategy=fixed ms=1077 course=PG Diploma in Big Data Analytics
+2025/11/24 19:45:11 LATENCY strategy=fixed ms=1081 course=PG Diploma in Full-Stack Web Development
+2025/11/24 19:45:11 LATENCY strategy=fixed ms=1088 course=BSc. Artificial Intelligence
+2025/11/24 19:45:11 LATENCY strategy=fixed ms=1028 course=Bachelor of Computer Science
+2025/11/24 19:45:11 LATENCY strategy=fixed ms=903 course=BSc. Computer Networks & Security
+2025/11/24 19:45:11 LATENCY strategy=fixed ms=713 course=Advanced Database Systems
+2025/11/24 19:45:12 LATENCY strategy=fixed ms=1268 course=Software Engineering Tech
+2025/11/24 19:45:12 LATENCY strategy=fixed ms=1087 course=Cloud Computing Specialist
+2025/11/24 19:45:12 LATENCY strategy=fixed ms=1031 course=Data Science & Analytics
+2025/11/24 19:45:12 LATENCY strategy=fixed ms=688 course=Master of Computer Science
+2025/11/24 19:45:12 LATENCY strategy=fixed ms=554 course=MSc. Cloud Computing & DevOps
+2025/11/24 19:45:12 LATENCY strategy=fixed ms=513 course=MSc. Cybersecurity & Digital Forensics
+2025/11/24 19:45:12 LATENCY strategy=fixed ms=451 course=MSc. Artificial Intelligence & Data Science
+2025/11/24 19:45:12 LATENCY strategy=fixed ms=335 course=MSc. Software Engineering
+2025/11/24 19:45:12 LATENCY strategy=fixed ms=296 course=PG Diploma in Cybersecurity
+2025/11/24 19:45:13 LATENCY strategy=fixed ms=1591 course=PG Diploma in Big Data Analytics
+2025/11/24 19:45:13 LATENCY strategy=fixed ms=1491 course=PG Diploma in Cloud Administration
+2025/11/24 19:45:13 LATENCY strategy=fixed ms=1442 course=PG Diploma in Full-Stack Web Development
+2025/11/24 19:45:13 LATENCY strategy=fixed ms=1341 course=BSc. Artificial Intelligence
+2025/11/24 19:45:13 LATENCY strategy=fixed ms=1197 course=Bachelor of Computer Science
+2025/11/24 19:45:13 LATENCY strategy=fixed ms=1010 course=BSc. Computer Networks & Security
+2025/11/24 19:45:13 LATENCY strategy=fixed ms=891 course=Advanced Database Systems
+2025/11/24 19:45:13 LATENCY strategy=fixed ms=751 course=Software Engineering Tech
+2025/11/24 19:45:13 LATENCY strategy=fixed ms=651 course=Cloud Computing Specialist
+2025/11/24 19:45:14 LATENCY strategy=fixed ms=1244 course=Data Science & Analytics
+2025/11/24 19:45:14 LATENCY strategy=fixed ms=842 course=Master of Computer Science
+2025/11/24 19:45:14 LATENCY strategy=fixed ms=742 course=MSc. Cybersecurity & Digital Forensics
+2025/11/24 19:45:14 LATENCY strategy=fixed ms=573 course=MSc. Artificial Intelligence & Data Science
+2025/11/24 19:45:14 LATENCY strategy=fixed ms=575 course=MSc. Cloud Computing & DevOps
+2025/11/24 19:45:14 LATENCY strategy=fixed ms=515 course=MSc. Software Engineering
+2025/11/24 19:45:14 LATENCY strategy=fixed ms=271 course=PG Diploma in Cybersecurity
+2025/11/24 19:45:15 LATENCY strategy=fixed ms=1726 course=PG Diploma in Big Data Analytics
+2025/11/24 19:45:15 LATENCY strategy=fixed ms=1685 course=PG Diploma in Cloud Administration
+2025/11/24 19:45:15 LATENCY strategy=fixed ms=1502 course=BSc. Artificial Intelligence
+2025/11/24 19:45:15 LATENCY strategy=fixed ms=1446 course=Bachelor of Computer Science
+2025/11/24 19:45:15 LATENCY strategy=fixed ms=1295 course=PG Diploma in Full-Stack Web Development
+2025/11/24 19:45:15 LATENCY strategy=fixed ms=1165 course=BSc. Computer Networks & Security
+2025/11/24 19:45:15 LATENCY strategy=fixed ms=967 course=Advanced Database Systems
+2025/11/24 19:45:15 LATENCY strategy=fixed ms=929 course=Software Engineering Tech
+2025/11/24 19:45:15 LATENCY strategy=fixed ms=873 course=Cloud Computing Specialist
+2025/11/24 19:45:16 LATENCY strategy=fixed ms=1422 course=Data Science & Analytics
+2025/11/24 19:45:16 LATENCY strategy=fixed ms=1075 course=Master of Computer Science
+2025/11/24 19:45:16 LATENCY strategy=fixed ms=781 course=MSc. Cybersecurity & Digital Forensics
+2025/11/24 19:45:16 LATENCY strategy=fixed ms=783 course=MSc. Cloud Computing & DevOps
+2025/11/24 19:45:16 LATENCY strategy=fixed ms=730 course=MSc. Artificial Intelligence & Data Science
+2025/11/24 19:45:16 LATENCY strategy=fixed ms=541 course=PG Diploma in Cybersecurity
+2025/11/24 19:45:16 LATENCY strategy=fixed ms=487 course=PG Diploma in Big Data Analytics
+2025/11/24 19:45:17 LATENCY strategy=fixed ms=1022 course=MSc. Software Engineering
+2025/11/24 19:45:17 LATENCY strategy=fixed ms=971 course=PG Diploma in Full-Stack Web Development
+2025/11/24 19:45:17 LATENCY strategy=fixed ms=924 course=BSc. Artificial Intelligence
+2025/11/24 19:45:17 LATENCY strategy=fixed ms=818 course=Bachelor of Computer Science
+2025/11/24 19:45:17 LATENCY strategy=fixed ms=763 course=BSc. Computer Networks & Security
+2025/11/24 19:45:17 LATENCY strategy=fixed ms=766 course=PG Diploma in Cloud Administration
+2025/11/24 19:45:17 LATENCY strategy=fixed ms=319 course=Advanced Database Systems

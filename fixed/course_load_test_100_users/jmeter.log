@@ -1,0 +1,427 @@
+2025-11-24 14:45:05,949 INFO o.a.j.u.JMeterUtils: Setting Locale to en_EN
+2025-11-24 14:45:05,978 INFO o.a.j.JMeter: Loading user properties from: C:\Program Files\apache-jmeter-5.6.3\apache-jmeter-5.6.3\bin\user.properties
+2025-11-24 14:45:05,978 INFO o.a.j.JMeter: Loading system properties from: C:\Program Files\apache-jmeter-5.6.3\apache-jmeter-5.6.3\bin\system.properties
+2025-11-24 14:45:05,988 INFO o.a.j.JMeter: Copyright (c) 1998-2024 The Apache Software Foundation
+2025-11-24 14:45:05,988 INFO o.a.j.JMeter: Version 5.6.3
+2025-11-24 14:45:05,988 INFO o.a.j.JMeter: java.version=23.0.2
+2025-11-24 14:45:05,988 INFO o.a.j.JMeter: java.vm.name=Java HotSpot(TM) 64-Bit Server VM
+2025-11-24 14:45:05,988 INFO o.a.j.JMeter: os.name=Windows 11
+2025-11-24 14:45:05,990 INFO o.a.j.JMeter: os.arch=amd64
+2025-11-24 14:45:05,990 INFO o.a.j.JMeter: os.version=10.0
+2025-11-24 14:45:05,990 INFO o.a.j.JMeter: file.encoding=UTF-8
+2025-11-24 14:45:05,990 INFO o.a.j.JMeter: java.awt.headless=true
+2025-11-24 14:45:05,990 INFO o.a.j.JMeter: Max memory     =1073741824
+2025-11-24 14:45:05,990 INFO o.a.j.JMeter: Available Processors =12
+2025-11-24 14:45:05,993 INFO o.a.j.JMeter: Default Locale=English (EN)
+2025-11-24 14:45:05,993 INFO o.a.j.JMeter: JMeter  Locale=English (EN)
+2025-11-24 14:45:05,993 INFO o.a.j.JMeter: JMeterHome=C:\Program Files\apache-jmeter-5.6.3\apache-jmeter-5.6.3
+2025-11-24 14:45:05,993 INFO o.a.j.JMeter: user.dir  =C:\Advanced Comp 1\Research\fixed\course_load_test_100_users
+2025-11-24 14:45:05,993 INFO o.a.j.JMeter: PWD       =C:\Advanced Comp 1\Research\fixed\course_load_test_100_users
+2025-11-24 14:45:06,040 INFO o.a.j.JMeter: IP: 192.168.2.11 Name: Kavya FullName: 192.168.2.11
+2025-11-24 14:45:06,072 INFO o.a.j.JMeter: Setting property 'jmeter.reportgenerator.outputdir' to:'C:\Advanced Comp 1\Research\fixed\course_load_test_100_users\report_100'
+2025-11-24 14:45:06,072 INFO o.a.j.s.FileServer: Default base='C:\Advanced Comp 1\Research\fixed\course_load_test_100_users'
+2025-11-24 14:45:06,072 INFO o.a.j.s.FileServer: Set new base='C:\Advanced Comp 1\Research\fixed\course_load_test_100_users\.'
+2025-11-24 14:45:06,355 INFO o.a.j.s.SaveService: Testplan (JMX) version: 2.2. Testlog (JTL) version: 2.2
+2025-11-24 14:45:06,401 INFO o.a.j.s.SaveService: Using SaveService properties version 5.0
+2025-11-24 14:45:06,401 INFO o.a.j.s.SaveService: Using SaveService properties file encoding UTF-8
+2025-11-24 14:45:06,401 INFO o.a.j.s.SaveService: Loading file: .\course_test_100.jmx
+2025-11-24 14:45:06,486 INFO o.a.j.p.h.s.HTTPSamplerBase: Parser for text/html is org.apache.jmeter.protocol.http.parser.LagartoBasedHtmlParser
+2025-11-24 14:45:06,486 INFO o.a.j.p.h.s.HTTPSamplerBase: Parser for application/xhtml+xml is org.apache.jmeter.protocol.http.parser.LagartoBasedHtmlParser
+2025-11-24 14:45:06,486 INFO o.a.j.p.h.s.HTTPSamplerBase: Parser for application/xml is org.apache.jmeter.protocol.http.parser.LagartoBasedHtmlParser
+2025-11-24 14:45:06,486 INFO o.a.j.p.h.s.HTTPSamplerBase: Parser for text/xml is org.apache.jmeter.protocol.http.parser.LagartoBasedHtmlParser
+2025-11-24 14:45:06,486 INFO o.a.j.p.h.s.HTTPSamplerBase: Parser for text/vnd.wap.wml is org.apache.jmeter.protocol.http.parser.RegexpHTMLParser
+2025-11-24 14:45:06,486 INFO o.a.j.p.h.s.HTTPSamplerBase: Parser for text/css is org.apache.jmeter.protocol.http.parser.CssParser
+2025-11-24 14:45:06,513 INFO o.a.j.JMeter: Creating summariser <summary>
+2025-11-24 14:45:06,513 INFO o.a.j.r.d.ReportGenerator: ReportGenerator will use for Parsing the separator: ','
+2025-11-24 14:45:06,513 INFO o.a.j.r.d.ReportGenerator: Will generate report at end of test from  results file: result_100.jtl
+2025-11-24 14:45:06,513 INFO o.a.j.r.d.ReportGenerator: Reading report generator properties from: C:\Program Files\apache-jmeter-5.6.3\apache-jmeter-5.6.3\bin\reportgenerator.properties
+2025-11-24 14:45:06,513 INFO o.a.j.r.d.ReportGenerator: Merging with JMeter properties
+2025-11-24 14:45:06,513 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.temp_dir' not found, using default value 'temp' instead.
+2025-11-24 14:45:06,528 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.apdex_per_transaction' not found, using default value 'null' instead.
+2025-11-24 14:45:06,528 INFO o.a.j.r.c.ReportGeneratorConfiguration: apdex_per_transaction is empty, not APDEX per transaction customization
+2025-11-24 14:45:06,528 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.sample_filter' not found, using default value 'null' instead.
+2025-11-24 14:45:06,528 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.report_title' not found, using default value 'null' instead.
+2025-11-24 14:45:06,528 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.start_date' not found, using default value 'null' instead.
+2025-11-24 14:45:06,528 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.end_date' not found, using default value 'null' instead.
+2025-11-24 14:45:06,528 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.date_format' not found, using default value 'null' instead.
+2025-11-24 14:45:06,528 INFO o.a.j.r.c.ReportGeneratorConfiguration: Will use date range start date: null, end date: null
+2025-11-24 14:45:06,528 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.graph.totalTPS.exclude_controllers' not found, using default value 'false' instead.
+2025-11-24 14:45:06,528 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.graph.activeThreadsOverTime.exclude_controllers' not found, using default value 'false' instead.
+2025-11-24 14:45:06,528 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.graph.timeVsThreads.exclude_controllers' not found, using default value 'false' instead.
+2025-11-24 14:45:06,528 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.graph.responseTimeDistribution.exclude_controllers' not found, using default value 'false' instead.
+2025-11-24 14:45:06,528 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.graph.transactionsPerSecond.exclude_controllers' not found, using default value 'false' instead.
+2025-11-24 14:45:06,528 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.graph.responseTimePercentiles.exclude_controllers' not found, using default value 'false' instead.
+2025-11-24 14:45:06,528 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.graph.responseTimePercentilesOverTime.exclude_controllers' not found, using default value 'false' instead.
+2025-11-24 14:45:06,528 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.graph.responseTimesOverTime.exclude_controllers' not found, using default value 'false' instead.
+2025-11-24 14:45:06,528 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.graph.connectTimeOverTime.exclude_controllers' not found, using default value 'false' instead.
+2025-11-24 14:45:06,528 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.graph.latenciesOverTime.exclude_controllers' not found, using default value 'false' instead.
+2025-11-24 14:45:06,533 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.exporter.json.filters_only_sample_series' not found, using default value 'true' instead.
+2025-11-24 14:45:06,533 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.exporter.json.series_filter' not found, using default value '' instead.
+2025-11-24 14:45:06,533 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.exporter.json.show_controllers_only' not found, using default value 'false' instead.
+2025-11-24 14:45:06,533 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.exporter.html.filters_only_sample_series' not found, using default value 'true' instead.
+2025-11-24 14:45:06,533 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.exporter.html.series_filter' not found, using default value '' instead.
+2025-11-24 14:45:06,533 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.exporter.html.show_controllers_only' not found, using default value 'false' instead.
+2025-11-24 14:45:06,549 INFO o.a.j.e.StandardJMeterEngine: Running the test!
+2025-11-24 14:45:06,549 INFO o.a.j.s.SampleEvent: List of sample_variables: []
+2025-11-24 14:45:06,549 INFO o.a.j.s.SampleEvent: List of sample_variables: []
+2025-11-24 14:45:06,551 INFO o.a.j.e.u.CompoundVariable: Note: Function class names must contain the string: '.functions.'
+2025-11-24 14:45:06,551 INFO o.a.j.e.u.CompoundVariable: Note: Function class names must not contain the string: '.gui.'
+2025-11-24 14:45:06,614 INFO o.a.j.JMeter: Running test (1764013506614)
+2025-11-24 14:45:06,640 INFO o.a.j.e.StandardJMeterEngine: Starting ThreadGroup: 1 : Load Users
+2025-11-24 14:45:06,640 INFO o.a.j.e.StandardJMeterEngine: Starting 100 threads for group Load Users.
+2025-11-24 14:45:06,640 INFO o.a.j.e.StandardJMeterEngine: Thread will continue on error
+2025-11-24 14:45:06,640 INFO o.a.j.t.ThreadGroup: Starting thread group... number=1 threads=100 ramp-up=10 delayedStart=false
+2025-11-24 14:45:06,693 INFO o.a.j.t.ThreadGroup: Started thread group number 1
+2025-11-24 14:45:06,693 INFO o.a.j.e.StandardJMeterEngine: All thread groups have been started
+2025-11-24 14:45:06,928 INFO o.a.j.t.JMeterThread: Thread started: Load Users 1-1
+2025-11-24 14:45:06,932 INFO o.a.j.s.FileServer: Stored: course_data.csv
+2025-11-24 14:45:06,976 INFO o.a.j.t.JMeterThread: Thread started: Load Users 1-2
+2025-11-24 14:45:07,034 INFO o.a.j.p.h.s.HTTPHCAbstractImpl: Local host = Kavya
+2025-11-24 14:45:07,044 INFO o.a.j.p.h.s.HTTPHC4Impl: HTTP request retry count = 0
+2025-11-24 14:45:07,047 INFO o.a.j.s.SampleResult: Note: Sample TimeStamps are START times
+2025-11-24 14:45:07,047 INFO o.a.j.s.SampleResult: sampleresult.default.encoding is set to UTF-8
+2025-11-24 14:45:07,047 INFO o.a.j.s.SampleResult: sampleresult.useNanoTime=true
+2025-11-24 14:45:07,047 INFO o.a.j.s.SampleResult: sampleresult.nanoThreadSleep=5000
+2025-11-24 14:45:07,076 INFO o.a.j.t.JMeterThread: Thread started: Load Users 1-3
+2025-11-24 14:45:07,174 INFO o.a.j.t.JMeterThread: Thread started: Load Users 1-4
+2025-11-24 14:45:07,255 INFO o.a.j.t.JMeterThread: Thread is done: Load Users 1-1
+2025-11-24 14:45:07,255 INFO o.a.j.t.JMeterThread: Thread finished: Load Users 1-1
+2025-11-24 14:45:07,288 INFO o.a.j.t.JMeterThread: Thread started: Load Users 1-5
+2025-11-24 14:45:07,388 INFO o.a.j.t.JMeterThread: Thread started: Load Users 1-6
+2025-11-24 14:45:07,498 INFO o.a.j.t.JMeterThread: Thread started: Load Users 1-7
+2025-11-24 14:45:07,570 INFO o.a.j.t.JMeterThread: Thread started: Load Users 1-8
+2025-11-24 14:45:07,672 INFO o.a.j.t.JMeterThread: Thread started: Load Users 1-9
+2025-11-24 14:45:07,785 INFO o.a.j.t.JMeterThread: Thread started: Load Users 1-10
+2025-11-24 14:45:07,946 INFO o.a.j.t.JMeterThread: Thread started: Load Users 1-11
+2025-11-24 14:45:07,981 INFO o.a.j.t.JMeterThread: Thread started: Load Users 1-12
+2025-11-24 14:45:08,082 INFO o.a.j.t.JMeterThread: Thread started: Load Users 1-13
+2025-11-24 14:45:08,089 INFO o.a.j.t.JMeterThread: Thread is done: Load Users 1-13
+2025-11-24 14:45:08,089 INFO o.a.j.t.JMeterThread: Thread finished: Load Users 1-13
+2025-11-24 14:45:08,184 INFO o.a.j.t.JMeterThread: Thread started: Load Users 1-14
+2025-11-24 14:45:08,283 INFO o.a.j.t.JMeterThread: Thread started: Load Users 1-15
+2025-11-24 14:45:08,290 INFO o.a.j.t.JMeterThread: Thread is done: Load Users 1-15
+2025-11-24 14:45:08,291 INFO o.a.j.t.JMeterThread: Thread finished: Load Users 1-15
+2025-11-24 14:45:08,381 INFO o.a.j.t.JMeterThread: Thread started: Load Users 1-16
+2025-11-24 14:45:08,478 INFO o.a.j.t.JMeterThread: Thread started: Load Users 1-17
+2025-11-24 14:45:08,579 INFO o.a.j.t.JMeterThread: Thread started: Load Users 1-18
+2025-11-24 14:45:08,681 INFO o.a.j.t.JMeterThread: Thread started: Load Users 1-19
+2025-11-24 14:45:08,720 INFO o.a.j.t.JMeterThread: Thread is done: Load Users 1-5
+2025-11-24 14:45:08,720 INFO o.a.j.t.JMeterThread: Thread is done: Load Users 1-9
+2025-11-24 14:45:08,721 INFO o.a.j.t.JMeterThread: Thread is done: Load Users 1-8
+2025-11-24 14:45:08,721 INFO o.a.j.t.JMeterThread: Thread finished: Load Users 1-5
+2025-11-24 14:45:08,721 INFO o.a.j.t.JMeterThread: Thread finished: Load Users 1-9
+2025-11-24 14:45:08,720 INFO o.a.j.t.JMeterThread: Thread is done: Load Users 1-17
+2025-11-24 14:45:08,721 INFO o.a.j.t.JMeterThread: Thread finished: Load Users 1-8
+2025-11-24 14:45:08,721 INFO o.a.j.t.JMeterThread: Thread finished: Load Users 1-17
+2025-11-24 14:45:08,721 INFO o.a.j.t.JMeterThread: Thread is done: Load Users 1-7
+2025-11-24 14:45:08,721 INFO o.a.j.t.JMeterThread: Thread finished: Load Users 1-7
+2025-11-24 14:45:08,722 INFO o.a.j.t.JMeterThread: Thread is done: Load Users 1-11
+2025-11-24 14:45:08,722 INFO o.a.j.t.JMeterThread: Thread is done: Load Users 1-3
+2025-11-24 14:45:08,722 INFO o.a.j.t.JMeterThread: Thread is done: Load Users 1-14
+2025-11-24 14:45:08,722 INFO o.a.j.t.JMeterThread: Thread finished: Load Users 1-11
+2025-11-24 14:45:08,722 INFO o.a.j.t.JMeterThread: Thread finished: Load Users 1-3
+2025-11-24 14:45:08,722 INFO o.a.j.t.JMeterThread: Thread is done: Load Users 1-10
+2025-11-24 14:45:08,723 INFO o.a.j.t.JMeterThread: Thread finished: Load Users 1-14
+2025-11-24 14:45:08,723 INFO o.a.j.t.JMeterThread: Thread finished: Load Users 1-10
+2025-11-24 14:45:08,723 INFO o.a.j.t.JMeterThread: Thread is done: Load Users 1-4
+2025-11-24 14:45:08,723 INFO o.a.j.t.JMeterThread: Thread is done: Load Users 1-2
+2025-11-24 14:45:08,723 INFO o.a.j.t.JMeterThread: Thread is done: Load Users 1-16
+2025-11-24 14:45:08,723 INFO o.a.j.t.JMeterThread: Thread finished: Load Users 1-4
+2025-11-24 14:45:08,723 INFO o.a.j.t.JMeterThread: Thread finished: Load Users 1-2
+2025-11-24 14:45:08,723 INFO o.a.j.t.JMeterThread: Thread finished: Load Users 1-16
+2025-11-24 14:45:08,726 INFO o.a.j.t.JMeterThread: Thread is done: Load Users 1-12
+2025-11-24 14:45:08,726 INFO o.a.j.t.JMeterThread: Thread is done: Load Users 1-6
+2025-11-24 14:45:08,726 INFO o.a.j.t.JMeterThread: Thread finished: Load Users 1-12
+2025-11-24 14:45:08,726 INFO o.a.j.t.JMeterThread: Thread finished: Load Users 1-6
+2025-11-24 14:45:08,766 INFO o.a.j.t.JMeterThread: Thread started: Load Users 1-20
+2025-11-24 14:45:08,774 INFO o.a.j.t.JMeterThread: Thread is done: Load Users 1-20
+2025-11-24 14:45:08,774 INFO o.a.j.t.JMeterThread: Thread finished: Load Users 1-20
+2025-11-24 14:45:08,922 INFO o.a.j.t.JMeterThread: Thread started: Load Users 1-21
+2025-11-24 14:45:08,985 INFO o.a.j.t.JMeterThread: Thread started: Load Users 1-22
+2025-11-24 14:45:08,994 INFO o.a.j.t.JMeterThread: Thread is done: Load Users 1-22
+2025-11-24 14:45:08,994 INFO o.a.j.t.JMeterThread: Thread finished: Load Users 1-22
+2025-11-24 14:45:09,101 INFO o.a.j.t.JMeterThread: Thread started: Load Users 1-23
+2025-11-24 14:45:09,127 INFO o.a.j.t.JMeterThread: Thread is done: Load Users 1-21
+2025-11-24 14:45:09,128 INFO o.a.j.t.JMeterThread: Thread finished: Load Users 1-21
+2025-11-24 14:45:09,178 INFO o.a.j.t.JMeterThread: Thread started: Load Users 1-24
+2025-11-24 14:45:09,277 INFO o.a.j.t.JMeterThread: Thread started: Load Users 1-25
+2025-11-24 14:45:09,397 INFO o.a.j.t.JMeterThread: Thread started: Load Users 1-26
+2025-11-24 14:45:09,496 INFO o.a.j.t.JMeterThread: Thread started: Load Users 1-27
+2025-11-24 14:45:09,598 INFO o.a.j.t.JMeterThread: Thread started: Load Users 1-28
+2025-11-24 14:45:09,695 INFO o.a.j.t.JMeterThread: Thread started: Load Users 1-29
+2025-11-24 14:45:09,763 INFO o.a.j.t.JMeterThread: Thread is done: Load Users 1-23
+2025-11-24 14:45:09,763 INFO o.a.j.t.JMeterThread: Thread is done: Load Users 1-27
+2025-11-24 14:45:09,763 INFO o.a.j.t.JMeterThread: Thread is done: Load Users 1-19
+2025-11-24 14:45:09,763 INFO o.a.j.t.JMeterThread: Thread finished: Load Users 1-23
+2025-11-24 14:45:09,763 INFO o.a.j.t.JMeterThread: Thread is done: Load Users 1-24
+2025-11-24 14:45:09,763 INFO o.a.j.t.JMeterThread: Thread finished: Load Users 1-19
+2025-11-24 14:45:09,763 INFO o.a.j.t.JMeterThread: Thread finished: Load Users 1-27
+2025-11-24 14:45:09,763 INFO o.a.j.t.JMeterThread: Thread is done: Load Users 1-18
+2025-11-24 14:45:09,764 INFO o.a.j.t.JMeterThread: Thread finished: Load Users 1-24
+2025-11-24 14:45:09,764 INFO o.a.j.t.JMeterThread: Thread finished: Load Users 1-18
+2025-11-24 14:45:09,795 INFO o.a.j.t.JMeterThread: Thread started: Load Users 1-30
+2025-11-24 14:45:09,898 INFO o.a.j.t.JMeterThread: Thread started: Load Users 1-31
+2025-11-24 14:45:09,989 INFO o.a.j.t.JMeterThread: Thread started: Load Users 1-32
+2025-11-24 14:45:10,093 INFO o.a.j.t.JMeterThread: Thread started: Load Users 1-33
+2025-11-24 14:45:10,191 INFO o.a.j.t.JMeterThread: Thread started: Load Users 1-34
+2025-11-24 14:45:10,204 INFO o.a.j.t.JMeterThread: Thread is done: Load Users 1-34
+2025-11-24 14:45:10,204 INFO o.a.j.t.JMeterThread: Thread finished: Load Users 1-34
+2025-11-24 14:45:10,289 INFO o.a.j.t.JMeterThread: Thread started: Load Users 1-35
+2025-11-24 14:45:10,388 INFO o.a.j.t.JMeterThread: Thread started: Load Users 1-36
+2025-11-24 14:45:10,395 INFO o.a.j.t.JMeterThread: Thread is done: Load Users 1-36
+2025-11-24 14:45:10,395 INFO o.a.j.t.JMeterThread: Thread finished: Load Users 1-36
+2025-11-24 14:45:10,483 INFO o.a.j.t.JMeterThread: Thread started: Load Users 1-37
+2025-11-24 14:45:10,592 INFO o.a.j.t.JMeterThread: Thread started: Load Users 1-38
+2025-11-24 14:45:10,693 INFO o.a.j.t.JMeterThread: Thread started: Load Users 1-39
+2025-11-24 14:45:10,780 INFO o.a.j.t.JMeterThread: Thread is done: Load Users 1-28
+2025-11-24 14:45:10,780 INFO o.a.j.t.JMeterThread: Thread finished: Load Users 1-28
+2025-11-24 14:45:10,783 INFO o.a.j.t.JMeterThread: Thread is done: Load Users 1-31
+2025-11-24 14:45:10,783 INFO o.a.j.t.JMeterThread: Thread finished: Load Users 1-31
+2025-11-24 14:45:10,787 INFO o.a.j.t.JMeterThread: Thread is done: Load Users 1-29
+2025-11-24 14:45:10,787 INFO o.a.j.t.JMeterThread: Thread is done: Load Users 1-30
+2025-11-24 14:45:10,787 INFO o.a.j.t.JMeterThread: Thread is done: Load Users 1-25
+2025-11-24 14:45:10,787 INFO o.a.j.t.JMeterThread: Thread finished: Load Users 1-29
+2025-11-24 14:45:10,787 INFO o.a.j.t.JMeterThread: Thread is done: Load Users 1-37
+2025-11-24 14:45:10,787 INFO o.a.j.t.JMeterThread: Thread is done: Load Users 1-33
+2025-11-24 14:45:10,787 INFO o.a.j.t.JMeterThread: Thread finished: Load Users 1-37
+2025-11-24 14:45:10,787 INFO o.a.j.t.JMeterThread: Thread finished: Load Users 1-33
+2025-11-24 14:45:10,787 INFO o.a.j.t.JMeterThread: Thread finished: Load Users 1-25
+2025-11-24 14:45:10,787 INFO o.a.j.t.JMeterThread: Thread finished: Load Users 1-30
+2025-11-24 14:45:10,788 INFO o.a.j.t.JMeterThread: Thread started: Load Users 1-40
+2025-11-24 14:45:10,790 INFO o.a.j.t.JMeterThread: Thread is done: Load Users 1-32
+2025-11-24 14:45:10,790 INFO o.a.j.t.JMeterThread: Thread is done: Load Users 1-26
+2025-11-24 14:45:10,790 INFO o.a.j.t.JMeterThread: Thread is done: Load Users 1-35
+2025-11-24 14:45:10,790 INFO o.a.j.t.JMeterThread: Thread finished: Load Users 1-32
+2025-11-24 14:45:10,790 INFO o.a.j.t.JMeterThread: Thread finished: Load Users 1-26
+2025-11-24 14:45:10,790 INFO o.a.j.t.JMeterThread: Thread finished: Load Users 1-35
+2025-11-24 14:45:10,878 INFO o.a.j.t.JMeterThread: Thread started: Load Users 1-41
+2025-11-24 14:45:10,887 INFO o.a.j.t.JMeterThread: Thread is done: Load Users 1-41
+2025-11-24 14:45:10,887 INFO o.a.j.t.JMeterThread: Thread finished: Load Users 1-41
+2025-11-24 14:45:10,984 INFO o.a.j.t.JMeterThread: Thread started: Load Users 1-42
+2025-11-24 14:45:11,091 INFO o.a.j.t.JMeterThread: Thread started: Load Users 1-43
+2025-11-24 14:45:11,098 INFO o.a.j.t.JMeterThread: Thread is done: Load Users 1-43
+2025-11-24 14:45:11,099 INFO o.a.j.t.JMeterThread: Thread finished: Load Users 1-43
+2025-11-24 14:45:11,184 INFO o.a.j.t.JMeterThread: Thread started: Load Users 1-44
+2025-11-24 14:45:11,202 INFO o.a.j.t.JMeterThread: Thread is done: Load Users 1-42
+2025-11-24 14:45:11,202 INFO o.a.j.t.JMeterThread: Thread finished: Load Users 1-42
+2025-11-24 14:45:11,291 INFO o.a.j.t.JMeterThread: Thread started: Load Users 1-45
+2025-11-24 14:45:11,384 INFO o.a.j.t.JMeterThread: Thread started: Load Users 1-46
+2025-11-24 14:45:11,483 INFO o.a.j.t.JMeterThread: Thread started: Load Users 1-47
+2025-11-24 14:45:11,569 INFO o.a.j.t.JMeterThread: Thread started: Load Users 1-48
+2025-11-24 14:45:11,663 INFO o.a.j.t.JMeterThread: Thread started: Load Users 1-49
+2025-11-24 14:45:11,790 INFO o.a.j.t.JMeterThread: Thread started: Load Users 1-50
+2025-11-24 14:45:11,818 INFO o.a.j.t.JMeterThread: Thread is done: Load Users 1-44
+2025-11-24 14:45:11,818 INFO o.a.j.t.JMeterThread: Thread is done: Load Users 1-40
+2025-11-24 14:45:11,818 INFO o.a.j.t.JMeterThread: Thread is done: Load Users 1-46
+2025-11-24 14:45:11,818 INFO o.a.j.t.JMeterThread: Thread finished: Load Users 1-40
+2025-11-24 14:45:11,818 INFO o.a.j.t.JMeterThread: Thread finished: Load Users 1-44
+2025-11-24 14:45:11,818 INFO o.a.j.t.JMeterThread: Thread is done: Load Users 1-45
+2025-11-24 14:45:11,818 INFO o.a.j.t.JMeterThread: Thread is done: Load Users 1-38
+2025-11-24 14:45:11,819 INFO o.a.j.t.JMeterThread: Thread is done: Load Users 1-39
+2025-11-24 14:45:11,819 INFO o.a.j.t.JMeterThread: Thread finished: Load Users 1-38
+2025-11-24 14:45:11,818 INFO o.a.j.t.JMeterThread: Thread finished: Load Users 1-46
+2025-11-24 14:45:11,820 INFO o.a.j.t.JMeterThread: Thread finished: Load Users 1-39
+2025-11-24 14:45:11,818 INFO o.a.j.t.JMeterThread: Thread is done: Load Users 1-48
+2025-11-24 14:45:11,819 INFO o.a.j.t.JMeterThread: Thread finished: Load Users 1-45
+2025-11-24 14:45:11,820 INFO o.a.j.t.JMeterThread: Thread finished: Load Users 1-48
+2025-11-24 14:45:11,824 INFO o.a.j.t.JMeterThread: Thread is done: Load Users 1-49
+2025-11-24 14:45:11,824 INFO o.a.j.t.JMeterThread: Thread is done: Load Users 1-47
+2025-11-24 14:45:11,824 INFO o.a.j.t.JMeterThread: Thread finished: Load Users 1-49
+2025-11-24 14:45:11,824 INFO o.a.j.t.JMeterThread: Thread finished: Load Users 1-47
+2025-11-24 14:45:11,884 INFO o.a.j.t.JMeterThread: Thread started: Load Users 1-51
+2025-11-24 14:45:11,983 INFO o.a.j.t.JMeterThread: Thread started: Load Users 1-52
+2025-11-24 14:45:12,088 INFO o.a.j.t.JMeterThread: Thread started: Load Users 1-53
+2025-11-24 14:45:12,189 INFO o.a.j.t.JMeterThread: Thread started: Load Users 1-54
+2025-11-24 14:45:12,284 INFO o.a.j.t.JMeterThread: Thread started: Load Users 1-55
+2025-11-24 14:45:12,290 INFO o.a.j.t.JMeterThread: Thread is done: Load Users 1-55
+2025-11-24 14:45:12,290 INFO o.a.j.t.JMeterThread: Thread finished: Load Users 1-55
+2025-11-24 14:45:12,388 INFO o.a.j.t.JMeterThread: Thread started: Load Users 1-56
+2025-11-24 14:45:12,488 INFO o.a.j.t.JMeterThread: Thread started: Load Users 1-57
+2025-11-24 14:45:12,494 INFO o.a.j.t.JMeterThread: Thread is done: Load Users 1-57
+2025-11-24 14:45:12,494 INFO o.a.j.t.JMeterThread: Thread finished: Load Users 1-57
+2025-11-24 14:45:12,578 INFO o.a.j.t.JMeterThread: Thread started: Load Users 1-58
+2025-11-24 14:45:12,675 INFO o.a.j.t.JMeterThread: Thread started: Load Users 1-59
+2025-11-24 14:45:12,786 INFO o.a.j.t.JMeterThread: Thread started: Load Users 1-60
+2025-11-24 14:45:12,870 INFO o.a.j.t.JMeterThread: Thread started: Load Users 1-61
+2025-11-24 14:45:12,973 INFO o.a.j.t.JMeterThread: Thread started: Load Users 1-62
+2025-11-24 14:45:12,981 INFO o.a.j.t.JMeterThread: Thread is done: Load Users 1-62
+2025-11-24 14:45:12,981 INFO o.a.j.t.JMeterThread: Thread finished: Load Users 1-62
+2025-11-24 14:45:13,003 INFO o.a.j.t.JMeterThread: Thread is done: Load Users 1-59
+2025-11-24 14:45:13,003 INFO o.a.j.t.JMeterThread: Thread is done: Load Users 1-51
+2025-11-24 14:45:13,003 INFO o.a.j.t.JMeterThread: Thread is done: Load Users 1-54
+2025-11-24 14:45:13,003 INFO o.a.j.t.JMeterThread: Thread finished: Load Users 1-51
+2025-11-24 14:45:13,003 INFO o.a.j.t.JMeterThread: Thread finished: Load Users 1-54
+2025-11-24 14:45:13,003 INFO o.a.j.t.JMeterThread: Thread is done: Load Users 1-58
+2025-11-24 14:45:13,003 INFO o.a.j.t.JMeterThread: Thread finished: Load Users 1-59
+2025-11-24 14:45:13,003 INFO o.a.j.t.JMeterThread: Thread finished: Load Users 1-58
+2025-11-24 14:45:13,003 INFO o.a.j.t.JMeterThread: Thread is done: Load Users 1-60
+2025-11-24 14:45:13,003 INFO o.a.j.t.JMeterThread: Thread is done: Load Users 1-50
+2025-11-24 14:45:13,003 INFO o.a.j.t.JMeterThread: Thread is done: Load Users 1-53
+2025-11-24 14:45:13,003 INFO o.a.j.t.JMeterThread: Thread is done: Load Users 1-52
+2025-11-24 14:45:13,003 INFO o.a.j.t.JMeterThread: Thread finished: Load Users 1-50
+2025-11-24 14:45:13,003 INFO o.a.j.t.JMeterThread: Thread finished: Load Users 1-52
+2025-11-24 14:45:13,003 INFO o.a.j.t.JMeterThread: Thread is done: Load Users 1-56
+2025-11-24 14:45:13,003 INFO o.a.j.t.JMeterThread: Thread finished: Load Users 1-60
+2025-11-24 14:45:13,004 INFO o.a.j.t.JMeterThread: Thread finished: Load Users 1-53
+2025-11-24 14:45:13,004 INFO o.a.j.t.JMeterThread: Thread finished: Load Users 1-56
+2025-11-24 14:45:13,079 INFO o.a.j.t.JMeterThread: Thread started: Load Users 1-63
+2025-11-24 14:45:13,173 INFO o.a.j.t.JMeterThread: Thread started: Load Users 1-64
+2025-11-24 14:45:13,185 INFO o.a.j.t.JMeterThread: Thread is done: Load Users 1-64
+2025-11-24 14:45:13,185 INFO o.a.j.t.JMeterThread: Thread finished: Load Users 1-64
+2025-11-24 14:45:13,254 INFO o.a.j.t.JMeterThread: Thread started: Load Users 1-65
+2025-11-24 14:45:13,375 INFO o.a.j.t.JMeterThread: Thread started: Load Users 1-66
+2025-11-24 14:45:13,402 INFO o.a.j.t.JMeterThread: Thread is done: Load Users 1-63
+2025-11-24 14:45:13,402 INFO o.a.j.t.JMeterThread: Thread finished: Load Users 1-63
+2025-11-24 14:45:13,481 INFO o.a.j.t.JMeterThread: Thread started: Load Users 1-67
+2025-11-24 14:45:13,574 INFO o.a.j.t.JMeterThread: Thread started: Load Users 1-68
+2025-11-24 14:45:13,678 INFO o.a.j.t.JMeterThread: Thread started: Load Users 1-69
+2025-11-24 14:45:13,780 INFO o.a.j.t.JMeterThread: Thread started: Load Users 1-70
+2025-11-24 14:45:13,839 INFO o.a.j.t.JMeterThread: Thread started: Load Users 1-71
+2025-11-24 14:45:13,975 INFO o.a.j.t.JMeterThread: Thread started: Load Users 1-72
+2025-11-24 14:45:14,075 INFO o.a.j.t.JMeterThread: Thread started: Load Users 1-73
+2025-11-24 14:45:14,099 INFO o.a.j.t.JMeterThread: Thread is done: Load Users 1-61
+2025-11-24 14:45:14,099 INFO o.a.j.t.JMeterThread: Thread is done: Load Users 1-66
+2025-11-24 14:45:14,099 INFO o.a.j.t.JMeterThread: Thread is done: Load Users 1-69
+2025-11-24 14:45:14,100 INFO o.a.j.t.JMeterThread: Thread finished: Load Users 1-61
+2025-11-24 14:45:14,100 INFO o.a.j.t.JMeterThread: Thread finished: Load Users 1-66
+2025-11-24 14:45:14,100 INFO o.a.j.t.JMeterThread: Thread finished: Load Users 1-69
+2025-11-24 14:45:14,102 INFO o.a.j.t.JMeterThread: Thread is done: Load Users 1-65
+2025-11-24 14:45:14,102 INFO o.a.j.t.JMeterThread: Thread is done: Load Users 1-70
+2025-11-24 14:45:14,102 INFO o.a.j.t.JMeterThread: Thread is done: Load Users 1-67
+2025-11-24 14:45:14,102 INFO o.a.j.t.JMeterThread: Thread finished: Load Users 1-65
+2025-11-24 14:45:14,102 INFO o.a.j.t.JMeterThread: Thread finished: Load Users 1-70
+2025-11-24 14:45:14,102 INFO o.a.j.t.JMeterThread: Thread finished: Load Users 1-67
+2025-11-24 14:45:14,102 INFO o.a.j.t.JMeterThread: Thread is done: Load Users 1-68
+2025-11-24 14:45:14,102 INFO o.a.j.t.JMeterThread: Thread finished: Load Users 1-68
+2025-11-24 14:45:14,174 INFO o.a.j.t.JMeterThread: Thread started: Load Users 1-74
+2025-11-24 14:45:14,280 INFO o.a.j.t.JMeterThread: Thread started: Load Users 1-75
+2025-11-24 14:45:14,374 INFO o.a.j.t.JMeterThread: Thread started: Load Users 1-76
+2025-11-24 14:45:14,380 INFO o.a.j.t.JMeterThread: Thread is done: Load Users 1-76
+2025-11-24 14:45:14,380 INFO o.a.j.t.JMeterThread: Thread finished: Load Users 1-76
+2025-11-24 14:45:14,464 INFO o.a.j.t.JMeterThread: Thread started: Load Users 1-77
+2025-11-24 14:45:14,572 INFO o.a.j.t.JMeterThread: Thread started: Load Users 1-78
+2025-11-24 14:45:14,579 INFO o.a.j.t.JMeterThread: Thread is done: Load Users 1-78
+2025-11-24 14:45:14,579 INFO o.a.j.t.JMeterThread: Thread finished: Load Users 1-78
+2025-11-24 14:45:14,672 INFO o.a.j.t.JMeterThread: Thread started: Load Users 1-79
+2025-11-24 14:45:14,772 INFO o.a.j.t.JMeterThread: Thread started: Load Users 1-80
+2025-11-24 14:45:14,873 INFO o.a.j.t.JMeterThread: Thread started: Load Users 1-81
+2025-11-24 14:45:14,963 INFO o.a.j.t.JMeterThread: Thread started: Load Users 1-82
+2025-11-24 14:45:15,045 INFO o.a.j.t.JMeterThread: Thread started: Load Users 1-83
+2025-11-24 14:45:15,051 INFO o.a.j.t.JMeterThread: Thread is done: Load Users 1-83
+2025-11-24 14:45:15,051 INFO o.a.j.t.JMeterThread: Thread finished: Load Users 1-83
+2025-11-24 14:45:15,128 INFO o.a.j.t.JMeterThread: Thread is done: Load Users 1-80
+2025-11-24 14:45:15,128 INFO o.a.j.t.JMeterThread: Thread is done: Load Users 1-77
+2025-11-24 14:45:15,128 INFO o.a.j.t.JMeterThread: Thread is done: Load Users 1-75
+2025-11-24 14:45:15,128 INFO o.a.j.t.JMeterThread: Thread is done: Load Users 1-73
+2025-11-24 14:45:15,128 INFO o.a.j.t.JMeterThread: Thread finished: Load Users 1-80
+2025-11-24 14:45:15,128 INFO o.a.j.t.JMeterThread: Thread is done: Load Users 1-72
+2025-11-24 14:45:15,128 INFO o.a.j.t.JMeterThread: Thread finished: Load Users 1-73
+2025-11-24 14:45:15,128 INFO o.a.j.t.JMeterThread: Thread finished: Load Users 1-72
+2025-11-24 14:45:15,128 INFO o.a.j.t.JMeterThread: Thread is done: Load Users 1-81
+2025-11-24 14:45:15,128 INFO o.a.j.t.JMeterThread: Thread is done: Load Users 1-74
+2025-11-24 14:45:15,128 INFO o.a.j.t.JMeterThread: Thread finished: Load Users 1-81
+2025-11-24 14:45:15,128 INFO o.a.j.t.JMeterThread: Thread finished: Load Users 1-75
+2025-11-24 14:45:15,128 INFO o.a.j.t.JMeterThread: Thread finished: Load Users 1-74
+2025-11-24 14:45:15,128 INFO o.a.j.t.JMeterThread: Thread finished: Load Users 1-77
+2025-11-24 14:45:15,128 INFO o.a.j.t.JMeterThread: Thread is done: Load Users 1-79
+2025-11-24 14:45:15,128 INFO o.a.j.t.JMeterThread: Thread is done: Load Users 1-71
+2025-11-24 14:45:15,129 INFO o.a.j.t.JMeterThread: Thread finished: Load Users 1-79
+2025-11-24 14:45:15,129 INFO o.a.j.t.JMeterThread: Thread finished: Load Users 1-71
+2025-11-24 14:45:15,159 INFO o.a.j.t.JMeterThread: Thread started: Load Users 1-84
+2025-11-24 14:45:15,244 INFO o.a.j.t.JMeterThread: Thread started: Load Users 1-85
+2025-11-24 14:45:15,249 INFO o.a.j.t.JMeterThread: Thread is done: Load Users 1-85
+2025-11-24 14:45:15,249 INFO o.a.j.t.JMeterThread: Thread finished: Load Users 1-85
+2025-11-24 14:45:15,360 INFO o.a.j.t.JMeterThread: Thread started: Load Users 1-86
+2025-11-24 14:45:15,383 INFO o.a.j.t.JMeterThread: Thread is done: Load Users 1-84
+2025-11-24 14:45:15,383 INFO o.a.j.t.JMeterThread: Thread finished: Load Users 1-84
+2025-11-24 14:45:15,467 INFO o.a.j.t.JMeterThread: Thread started: Load Users 1-87
+2025-11-24 14:45:15,568 INFO o.a.j.t.JMeterThread: Thread started: Load Users 1-88
+2025-11-24 14:45:15,661 INFO o.a.j.t.JMeterThread: Thread started: Load Users 1-89
+2025-11-24 14:45:15,742 INFO o.a.j.t.JMeterThread: Thread started: Load Users 1-90
+2025-11-24 14:45:15,866 INFO o.a.j.t.JMeterThread: Thread started: Load Users 1-91
+2025-11-24 14:45:15,939 INFO o.a.j.t.JMeterThread: Thread started: Load Users 1-92
+2025-11-24 14:45:16,060 INFO o.a.j.t.JMeterThread: Thread started: Load Users 1-93
+2025-11-24 14:45:16,140 INFO o.a.j.t.JMeterThread: Thread started: Load Users 1-94
+2025-11-24 14:45:16,184 INFO o.a.j.t.JMeterThread: Thread is done: Load Users 1-92
+2025-11-24 14:45:16,184 INFO o.a.j.t.JMeterThread: Thread is done: Load Users 1-82
+2025-11-24 14:45:16,184 INFO o.a.j.t.JMeterThread: Thread finished: Load Users 1-92
+2025-11-24 14:45:16,185 INFO o.a.j.t.JMeterThread: Thread is done: Load Users 1-88
+2025-11-24 14:45:16,184 INFO o.a.j.t.JMeterThread: Thread is done: Load Users 1-89
+2025-11-24 14:45:16,185 INFO o.a.j.t.JMeterThread: Thread finished: Load Users 1-82
+2025-11-24 14:45:16,185 INFO o.a.j.t.JMeterThread: Thread is done: Load Users 1-87
+2025-11-24 14:45:16,186 INFO o.a.j.t.JMeterThread: Thread finished: Load Users 1-88
+2025-11-24 14:45:16,185 INFO o.a.j.t.JMeterThread: Thread is done: Load Users 1-91
+2025-11-24 14:45:16,185 INFO o.a.j.t.JMeterThread: Thread finished: Load Users 1-89
+2025-11-24 14:45:16,185 INFO o.a.j.t.JMeterThread: Thread is done: Load Users 1-86
+2025-11-24 14:45:16,186 INFO o.a.j.t.JMeterThread: Thread finished: Load Users 1-87
+2025-11-24 14:45:16,187 INFO o.a.j.t.JMeterThread: Thread finished: Load Users 1-91
+2025-11-24 14:45:16,187 INFO o.a.j.t.JMeterThread: Thread finished: Load Users 1-86
+2025-11-24 14:45:16,239 INFO o.a.j.t.JMeterThread: Thread started: Load Users 1-95
+2025-11-24 14:45:16,339 INFO o.a.j.t.JMeterThread: Thread started: Load Users 1-96
+2025-11-24 14:45:16,392 INFO o.a.j.t.JMeterThread: Thread started: Load Users 1-98
+2025-11-24 14:45:16,400 INFO o.a.j.t.JMeterThread: Thread is done: Load Users 1-98
+2025-11-24 14:45:16,400 INFO o.a.j.t.JMeterThread: Thread finished: Load Users 1-98
+2025-11-24 14:45:16,439 INFO o.a.j.t.JMeterThread: Thread started: Load Users 1-97
+2025-11-24 14:45:16,638 INFO o.a.j.t.JMeterThread: Thread started: Load Users 1-99
+2025-11-24 14:45:16,643 INFO o.a.j.t.JMeterThread: Thread is done: Load Users 1-99
+2025-11-24 14:45:16,644 INFO o.a.j.t.JMeterThread: Thread finished: Load Users 1-99
+2025-11-24 14:45:16,736 INFO o.a.j.t.JMeterThread: Thread started: Load Users 1-100
+2025-11-24 14:45:17,333 INFO o.a.j.t.JMeterThread: Thread is done: Load Users 1-90
+2025-11-24 14:45:17,333 INFO o.a.j.t.JMeterThread: Thread is done: Load Users 1-100
+2025-11-24 14:45:17,333 INFO o.a.j.t.JMeterThread: Thread is done: Load Users 1-97
+2025-11-24 14:45:17,334 INFO o.a.j.t.JMeterThread: Thread finished: Load Users 1-100
+2025-11-24 14:45:17,334 INFO o.a.j.t.JMeterThread: Thread finished: Load Users 1-90
+2025-11-24 14:45:17,334 INFO o.a.j.t.JMeterThread: Thread is done: Load Users 1-93
+2025-11-24 14:45:17,333 INFO o.a.j.t.JMeterThread: Thread is done: Load Users 1-96
+2025-11-24 14:45:17,334 INFO o.a.j.t.JMeterThread: Thread finished: Load Users 1-93
+2025-11-24 14:45:17,334 INFO o.a.j.t.JMeterThread: Thread is done: Load Users 1-95
+2025-11-24 14:45:17,334 INFO o.a.j.t.JMeterThread: Thread is done: Load Users 1-94
+2025-11-24 14:45:17,335 INFO o.a.j.t.JMeterThread: Thread finished: Load Users 1-96
+2025-11-24 14:45:17,335 INFO o.a.j.t.JMeterThread: Thread finished: Load Users 1-94
+2025-11-24 14:45:17,335 INFO o.a.j.t.JMeterThread: Thread finished: Load Users 1-97
+2025-11-24 14:45:17,335 INFO o.a.j.t.JMeterThread: Thread finished: Load Users 1-95
+2025-11-24 14:45:17,335 INFO o.a.j.e.StandardJMeterEngine: Notifying test listeners of end of test
+2025-11-24 14:45:17,336 INFO o.a.j.s.FileServer: Close: course_data.csv
+2025-11-24 14:45:17,340 INFO o.a.j.r.Summariser: summary =    100 in 00:00:11 =    9.3/s Avg:   648 Min:     3 Max:  1589 Err:    23 (23.00%)
+2025-11-24 14:45:17,341 INFO o.a.j.JMeter: Generating Dashboard
+2025-11-24 14:45:17,341 INFO o.a.j.r.d.ReportGenerator: Flushing result collector before report Generation
+2025-11-24 14:45:17,421 INFO o.a.j.r.p.NormalizerSampleConsumer: Using format, 'ms', to parse timeStamp field
+2025-11-24 14:45:17,635 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.AggregateConsumer#stopProducing(): beginDate produced 0 samples
+2025-11-24 14:45:17,635 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.AggregateConsumer#stopProducing(): endDate produced 0 samples
+2025-11-24 14:45:17,654 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.ApdexSummaryConsumer#stopProducing(): apdexSummary produced 0 samples
+2025-11-24 14:45:17,654 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.RequestsSummaryConsumer#stopProducing(): requestsSummary produced 0 samples
+2025-11-24 14:45:17,660 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.StatisticsSummaryConsumer#stopProducing(): statisticsSummary produced 0 samples
+2025-11-24 14:45:17,660 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.Top5ErrorsBySamplerConsumer#stopProducing(): top5ErrorsBySampler produced 0 samples
+2025-11-24 14:45:17,660 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.ErrorsSummaryConsumer#stopProducing(): errorsSummary produced 0 samples
+2025-11-24 14:45:17,660 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.HitsPerSecondGraphConsumer#stopProducing(): hitsPerSecond produced 0 samples
+2025-11-24 14:45:17,709 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.LatencyVSRequestGraphConsumer#stopProducing(): latencyVsRequest produced 0 samples
+2025-11-24 14:45:17,709 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.SyntheticResponseTimeDistributionGraphConsumer#stopProducing(): syntheticResponseTimeDistribution produced 0 samples
+2025-11-24 14:45:17,710 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.BytesThroughputGraphConsumer#stopProducing(): bytesThroughputOverTime produced 0 samples
+2025-11-24 14:45:17,710 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.CodesPerSecondGraphConsumer#stopProducing(): codesPerSecond produced 0 samples
+2025-11-24 14:45:17,746 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.ResponseTimeVSRequestGraphConsumer#stopProducing(): responseTimeVsRequest produced 0 samples
+2025-11-24 14:45:17,746 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.FilterConsumer#stopProducing(): startIntervalControlerFilter produced 700 samples
+2025-11-24 14:45:17,746 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.TotalTPSGraphConsumer#stopProducing(): totalTPS produced 0 samples
+2025-11-24 14:45:17,746 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.ActiveThreadsGraphConsumer#stopProducing(): activeThreadsOverTime produced 0 samples
+2025-11-24 14:45:17,746 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.TimeVSThreadGraphConsumer#stopProducing(): timeVsThreads produced 0 samples
+2025-11-24 14:45:17,752 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.ResponseTimeDistributionGraphConsumer#stopProducing(): responseTimeDistribution produced 0 samples
+2025-11-24 14:45:17,752 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.TransactionsPerSecondGraphConsumer#stopProducing(): transactionsPerSecond produced 0 samples
+2025-11-24 14:45:17,752 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.ResponseTimePercentilesGraphConsumer#stopProducing(): responseTimePercentiles produced 0 samples
+2025-11-24 14:45:17,752 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.ResponseTimePercentilesOverTimeGraphConsumer#stopProducing(): responseTimePercentilesOverTime produced 0 samples
+2025-11-24 14:45:17,752 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.ResponseTimeOverTimeGraphConsumer#stopProducing(): responseTimesOverTime produced 0 samples
+2025-11-24 14:45:17,752 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.ConnectTimeOverTimeGraphConsumer#stopProducing(): connectTimeOverTime produced 0 samples
+2025-11-24 14:45:17,752 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.LatencyOverTimeGraphConsumer#stopProducing(): latenciesOverTime produced 0 samples
+2025-11-24 14:45:17,752 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.FilterConsumer#stopProducing(): nameFilter produced 1500 samples
+2025-11-24 14:45:17,757 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.FilterConsumer#stopProducing(): dateRangeFilter produced 300 samples
+2025-11-24 14:45:17,757 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.NormalizerSampleConsumer#stopProducing(): normalizer produced 100 samples
+2025-11-24 14:45:17,757 INFO o.a.j.r.p.CsvFileSampleSource: produce(): 100 samples produced in 311ms on channel 0
+2025-11-24 14:45:17,757 INFO o.a.j.r.d.ReportGenerator: Exporting data using exporter:'json' of className:'org.apache.jmeter.report.dashboard.JsonExporter'
+2025-11-24 14:45:18,000 INFO o.a.j.r.d.JsonExporter: Found data for consumer statisticsSummary in context
+2025-11-24 14:45:18,000 INFO o.a.j.r.d.JsonExporter: Creating statistics for overall
+2025-11-24 14:45:18,000 INFO o.a.j.r.d.JsonExporter: Creating statistics for other transactions
+2025-11-24 14:45:18,000 INFO o.a.j.r.d.JsonExporter: Checking output folder
+2025-11-24 14:45:18,010 INFO o.a.j.r.d.JsonExporter: Writing statistics JSON to C:\Advanced Comp 1\Research\fixed\course_load_test_100_users\report_100\statistics.json
+2025-11-24 14:45:18,117 INFO o.a.j.r.d.ReportGenerator: Exporting data using exporter:'html' of className:'org.apache.jmeter.report.dashboard.HtmlTemplateExporter'
+2025-11-24 14:45:18,124 INFO o.a.j.r.d.HtmlTemplateExporter: Will generate dashboard in folder: C:\Advanced Comp 1\Research\fixed\course_load_test_100_users\report_100
+2025-11-24 14:45:18,357 INFO o.a.j.r.d.HtmlTemplateExporter: Report will be generated in: C:\Advanced Comp 1\Research\fixed\course_load_test_100_users\report_100, creating folder structure
+2025-11-24 14:45:18,363 INFO o.a.j.r.d.TemplateVisitor: Copying folder from 'C:\Program Files\apache-jmeter-5.6.3\apache-jmeter-5.6.3\bin\report-template' to 'C:\Advanced Comp 1\Research\fixed\course_load_test_100_users\report_100', got message: C:\Advanced Comp 1\Research\fixed\course_load_test_100_users\report_100, found non empty folder with following content [C:\Advanced Comp 1\Research\fixed\course_load_test_100_users\report_100\statistics.json], will be ignored
+2025-11-24 14:45:19,187 INFO o.a.j.JMeter: Dashboard generated

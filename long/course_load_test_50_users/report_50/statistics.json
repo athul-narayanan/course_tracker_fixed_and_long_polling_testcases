@@ -1,0 +1,34 @@
+{
+  "Total" : {
+    "transaction" : "Total",
+    "sampleCount" : 50,
+    "errorCount" : 11,
+    "errorPct" : 22.0,
+    "meanResTime" : 755.36,
+    "medianResTime" : 790.0,
+    "minResTime" : 4.0,
+    "maxResTime" : 1754.0,
+    "pct1ResTime" : 1380.1,
+    "pct2ResTime" : 1503.4499999999994,
+    "pct3ResTime" : 1754.0,
+    "throughput" : 4.5901037363444415,
+    "receivedKBytesPerSec" : 0.8196741886991645,
+    "sentKBytesPerSec" : 1.489632103185532
+  },
+  "Add Course" : {
+    "transaction" : "Add Course",
+    "sampleCount" : 50,
+    "errorCount" : 11,
+    "errorPct" : 22.0,
+    "meanResTime" : 755.36,
+    "medianResTime" : 790.0,
+    "minResTime" : 4.0,
+    "maxResTime" : 1754.0,
+    "pct1ResTime" : 1380.1,
+    "pct2ResTime" : 1503.4499999999994,
+    "pct3ResTime" : 1754.0,
+    "throughput" : 4.5901037363444415,
+    "receivedKBytesPerSec" : 0.8196741886991645,
+    "sentKBytesPerSec" : 1.489632103185532
+  }
+}

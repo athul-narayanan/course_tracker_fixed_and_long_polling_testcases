@@ -1,0 +1,301 @@
+timeStamp,elapsed,label,responseCode,responseMessage,threadName,dataType,success,failureMessage,bytes,sentBytes,grpThreads,allThreads,URL,Latency,IdleTime,Connect
+1764014522818,123,Add Course,400,Bad Request,Load Users 1-1,text,false,,175,335,10,10,http://localhost:8080/course-tracker-api/universities/add,122,0,38
+1764014523032,5,Add Course,400,Bad Request,Load Users 1-13,text,false,,175,325,12,12,http://localhost:8080/course-tracker-api/universities/add,5,0,0
+1764014523096,4,Add Course,400,Bad Request,Load Users 1-15,text,false,,175,337,13,13,http://localhost:8080/course-tracker-api/universities/add,4,0,1
+1764014523261,6,Add Course,400,Bad Request,Load Users 1-20,text,false,,175,331,17,17,http://localhost:8080/course-tracker-api/universities/add,5,0,1
+1764014523324,5,Add Course,400,Bad Request,Load Users 1-22,text,false,,175,335,18,18,http://localhost:8080/course-tracker-api/universities/add,5,0,1
+1764014523290,413,Add Course,500,Internal Server Error,Load Users 1-21,text,false,,196,327,28,28,http://localhost:8080/course-tracker-api/universities/add,412,0,2
+1764014523715,5,Add Course,400,Bad Request,Load Users 1-34,text,false,,175,325,28,28,http://localhost:8080/course-tracker-api/universities/add,5,0,1
+1764014523783,3,Add Course,400,Bad Request,Load Users 1-36,text,false,,175,337,29,29,http://localhost:8080/course-tracker-api/universities/add,3,0,1
+1764014523945,4,Add Course,400,Bad Request,Load Users 1-41,text,false,,175,331,33,33,http://localhost:8080/course-tracker-api/universities/add,3,0,1
+1764014524013,9,Add Course,400,Bad Request,Load Users 1-43,text,false,,175,335,34,34,http://localhost:8080/course-tracker-api/universities/add,9,0,1
+1764014522818,1544,Add Course,201,Created,Load Users 1-4,text,true,,184,331,43,43,http://localhost:8080/course-tracker-api/universities/add,1544,0,39
+1764014522819,1545,Add Course,201,Created,Load Users 1-5,text,true,,184,345,43,43,http://localhost:8080/course-tracker-api/universities/add,1544,0,39
+1764014523748,620,Add Course,201,Created,Load Users 1-35,text,true,,184,335,41,41,http://localhost:8080/course-tracker-api/universities/add,620,0,1
+1764014522868,1500,Add Course,201,Created,Load Users 1-8,text,true,,184,334,41,41,http://localhost:8080/course-tracker-api/universities/add,1500,0,1
+1764014522966,1402,Add Course,201,Created,Load Users 1-11,text,true,,184,330,41,41,http://localhost:8080/course-tracker-api/universities/add,1402,0,0
+1764014523359,1012,Add Course,201,Created,Load Users 1-23,text,true,,184,326,38,38,http://localhost:8080/course-tracker-api/universities/add,1011,0,3
+1764014523130,1241,Add Course,201,Created,Load Users 1-16,text,true,,184,327,38,38,http://localhost:8080/course-tracker-api/universities/add,1241,0,1
+1764014523001,1371,Add Course,201,Created,Load Users 1-12,text,true,,184,331,36,36,http://localhost:8080/course-tracker-api/universities/add,1371,0,1
+1764014523064,1309,Add Course,201,Created,Load Users 1-14,text,true,,184,335,36,36,http://localhost:8080/course-tracker-api/universities/add,1308,0,1
+1764014523884,489,Add Course,201,Created,Load Users 1-39,text,true,,184,331,36,36,http://localhost:8080/course-tracker-api/universities/add,488,0,0
+1764014524108,268,Add Course,201,Created,Load Users 1-46,text,true,,184,331,34,34,http://localhost:8080/course-tracker-api/universities/add,268,0,1
+1764014523226,1150,Add Course,201,Created,Load Users 1-19,text,true,,184,324,34,34,http://localhost:8080/course-tracker-api/universities/add,1150,0,1
+1764014522837,1539,Add Course,201,Created,Load Users 1-7,text,true,,184,332,34,34,http://localhost:8080/course-tracker-api/universities/add,1539,0,20
+1764014522818,1557,Add Course,201,Created,Load Users 1-3,text,true,,184,340,34,34,http://localhost:8080/course-tracker-api/universities/add,1557,0,39
+1764014523685,691,Add Course,201,Created,Load Users 1-33,text,true,,184,331,34,34,http://localhost:8080/course-tracker-api/universities/add,691,0,1
+1764014522818,1558,Add Course,201,Created,Load Users 1-2,text,true,,184,326,34,34,http://localhost:8080/course-tracker-api/universities/add,1557,0,39
+1764014524076,304,Add Course,201,Created,Load Users 1-45,text,true,,184,340,28,28,http://localhost:8080/course-tracker-api/universities/add,303,0,1
+1764014523914,466,Add Course,201,Created,Load Users 1-40,text,true,,184,324,28,28,http://localhost:8080/course-tracker-api/universities/add,465,0,1
+1764014523455,928,Add Course,201,Created,Load Users 1-26,text,true,,184,345,26,26,http://localhost:8080/course-tracker-api/universities/add,927,0,3
+1764014523662,721,Add Course,201,Created,Load Users 1-32,text,true,,184,330,26,26,http://localhost:8080/course-tracker-api/universities/add,720,0,1
+1764014523423,961,Add Course,201,Created,Load Users 1-25,text,true,,184,331,24,24,http://localhost:8080/course-tracker-api/universities/add,960,0,1
+1764014523584,800,Add Course,201,Created,Load Users 1-30,text,true,,184,336,24,24,http://localhost:8080/course-tracker-api/universities/add,800,0,1
+1764014523630,754,Add Course,201,Created,Load Users 1-31,text,true,,184,345,24,24,http://localhost:8080/course-tracker-api/universities/add,754,0,1
+1764014523848,536,Add Course,201,Created,Load Users 1-38,text,true,,184,327,24,24,http://localhost:8080/course-tracker-api/universities/add,536,0,1
+1764014524208,177,Add Course,201,Created,Load Users 1-49,text,true,,184,332,22,22,http://localhost:8080/course-tracker-api/universities/add,177,0,1
+1764014523390,995,Add Course,201,Created,Load Users 1-24,text,true,,184,340,22,22,http://localhost:8080/course-tracker-api/universities/add,995,0,2
+1764014522937,1448,Add Course,201,Created,Load Users 1-10,text,true,,184,345,22,22,http://localhost:8080/course-tracker-api/universities/add,1448,0,1
+1764014523554,831,Add Course,201,Created,Load Users 1-29,text,true,,184,334,21,21,http://localhost:8080/course-tracker-api/universities/add,831,0,0
+1764014523490,895,Add Course,201,Created,Load Users 1-27,text,true,,184,325,20,20,http://localhost:8080/course-tracker-api/universities/add,895,0,2
+1764014523194,1193,Add Course,201,Created,Load Users 1-18,text,true,,184,331,15,15,http://localhost:8080/course-tracker-api/universities/add,1192,0,1
+1764014523521,866,Add Course,201,Created,Load Users 1-28,text,true,,184,332,15,15,http://localhost:8080/course-tracker-api/universities/add,865,0,1
+1764014523163,1225,Add Course,201,Created,Load Users 1-17,text,true,,184,327,13,13,http://localhost:8080/course-tracker-api/universities/add,1225,0,2
+1764014522901,1487,Add Course,201,Created,Load Users 1-9,text,true,,184,336,13,13,http://localhost:8080/course-tracker-api/universities/add,1487,0,1
+1764014522819,1569,Add Course,201,Created,Load Users 1-6,text,true,,184,325,13,13,http://localhost:8080/course-tracker-api/universities/add,1568,0,38
+1764014523815,576,Add Course,201,Created,Load Users 1-37,text,true,,184,327,10,10,http://localhost:8080/course-tracker-api/universities/add,576,0,1
+1764014523978,413,Add Course,500,Internal Server Error,Load Users 1-42,text,false,,196,327,10,10,http://localhost:8080/course-tracker-api/universities/add,413,0,2
+1764014524406,8,Add Course,400,Bad Request,Load Users 1-55,text,false,,175,325,9,9,http://localhost:8080/course-tracker-api/universities/add,8,0,1
+1764014524473,5,Add Course,400,Bad Request,Load Users 1-57,text,false,,175,337,10,10,http://localhost:8080/course-tracker-api/universities/add,5,0,1
+1764014524635,6,Add Course,400,Bad Request,Load Users 1-62,text,false,,175,331,14,14,http://localhost:8080/course-tracker-api/universities/add,5,0,1
+1764014524704,8,Add Course,400,Bad Request,Load Users 1-64,text,false,,175,335,15,15,http://localhost:8080/course-tracker-api/universities/add,7,0,1
+1764014524669,133,Add Course,500,Internal Server Error,Load Users 1-63,text,false,,196,327,17,17,http://localhost:8080/course-tracker-api/universities/add,132,0,1
+1764014525094,6,Add Course,400,Bad Request,Load Users 1-76,text,false,,175,325,25,25,http://localhost:8080/course-tracker-api/universities/add,6,0,2
+1764014525158,8,Add Course,400,Bad Request,Load Users 1-78,text,false,,175,337,26,26,http://localhost:8080/course-tracker-api/universities/add,8,0,2
+1764014525321,4,Add Course,400,Bad Request,Load Users 1-83,text,false,,175,331,30,30,http://localhost:8080/course-tracker-api/universities/add,4,0,1
+1764014524338,1048,Add Course,201,Created,Load Users 1-53,text,true,,184,330,31,31,http://localhost:8080/course-tracker-api/universities/add,1048,0,1
+1764014524244,1142,Add Course,201,Created,Load Users 1-50,text,true,,184,334,31,31,http://localhost:8080/course-tracker-api/universities/add,1142,0,2
+1764014525057,329,Add Course,201,Created,Load Users 1-75,text,true,,184,331,31,31,http://localhost:8080/course-tracker-api/universities/add,329,0,1
+1764014525187,199,Add Course,201,Created,Load Users 1-79,text,true,,184,327,31,31,http://localhost:8080/course-tracker-api/universities/add,199,0,1
+1764014524276,1110,Add Course,201,Created,Load Users 1-51,text,true,,184,336,31,31,http://localhost:8080/course-tracker-api/universities/add,1110,0,2
+1764014524737,649,Add Course,201,Created,Load Users 1-65,text,true,,184,326,31,31,http://localhost:8080/course-tracker-api/universities/add,649,0,1
+1764014524178,1209,Add Course,201,Created,Load Users 1-48,text,true,,184,325,31,31,http://localhost:8080/course-tracker-api/universities/add,1209,0,1
+1764014525028,359,Add Course,201,Created,Load Users 1-74,text,true,,184,330,31,31,http://localhost:8080/course-tracker-api/universities/add,359,0,1
+1764014525122,266,Add Course,201,Created,Load Users 1-77,text,true,,184,335,23,23,http://localhost:8080/course-tracker-api/universities/add,265,0,1
+1764014524437,951,Add Course,201,Created,Load Users 1-56,text,true,,184,335,23,23,http://localhost:8080/course-tracker-api/universities/add,951,0,1
+1764014524516,873,Add Course,201,Created,Load Users 1-58,text,true,,184,327,21,21,http://localhost:8080/course-tracker-api/universities/add,873,0,1
+1764014524374,1015,Add Course,201,Created,Load Users 1-54,text,true,,184,331,21,21,http://localhost:8080/course-tracker-api/universities/add,1015,0,3
+1764014524143,1246,Add Course,201,Created,Load Users 1-47,text,true,,184,345,21,21,http://localhost:8080/course-tracker-api/universities/add,1246,0,1
+1764014524861,528,Add Course,201,Created,Load Users 1-69,text,true,,184,325,21,21,http://localhost:8080/course-tracker-api/universities/add,528,0,1
+1764014524536,853,Add Course,201,Created,Load Users 1-59,text,true,,184,327,21,21,http://localhost:8080/course-tracker-api/universities/add,853,0,1
+1764014524965,424,Add Course,201,Created,Load Users 1-72,text,true,,184,336,20,20,http://localhost:8080/course-tracker-api/universities/add,424,0,1
+1764014524799,590,Add Course,201,Created,Load Users 1-67,text,true,,184,331,20,20,http://localhost:8080/course-tracker-api/universities/add,590,0,1
+1764014524898,492,Add Course,201,Created,Load Users 1-70,text,true,,184,332,16,16,http://localhost:8080/course-tracker-api/universities/add,492,0,1
+1764014524995,395,Add Course,201,Created,Load Users 1-73,text,true,,184,345,16,16,http://localhost:8080/course-tracker-api/universities/add,395,0,2
+1764014524926,464,Add Course,201,Created,Load Users 1-71,text,true,,184,334,15,15,http://localhost:8080/course-tracker-api/universities/add,464,0,1
+1764014524768,624,Add Course,201,Created,Load Users 1-66,text,true,,184,340,11,11,http://localhost:8080/course-tracker-api/universities/add,623,0,1
+1764014524828,564,Add Course,201,Created,Load Users 1-68,text,true,,184,345,11,11,http://localhost:8080/course-tracker-api/universities/add,563,0,1
+1764014524044,1348,Add Course,201,Created,Load Users 1-44,text,true,,184,326,11,11,http://localhost:8080/course-tracker-api/universities/add,1348,0,1
+1764014524309,1083,Add Course,201,Created,Load Users 1-52,text,true,,184,345,11,11,http://localhost:8080/course-tracker-api/universities/add,1083,0,1
+1764014524605,787,Add Course,201,Created,Load Users 1-61,text,true,,184,324,11,11,http://localhost:8080/course-tracker-api/universities/add,787,0,1
+1764014525252,142,Add Course,201,Created,Load Users 1-81,text,true,,184,331,6,6,http://localhost:8080/course-tracker-api/universities/add,141,0,1
+1764014524570,824,Add Course,201,Created,Load Users 1-60,text,true,,184,331,6,6,http://localhost:8080/course-tracker-api/universities/add,823,0,1
+1764014525387,11,Add Course,400,Bad Request,Load Users 1-85,text,false,,175,335,4,4,http://localhost:8080/course-tracker-api/universities/add,10,0,1
+1764014525352,170,Add Course,500,Internal Server Error,Load Users 1-84,text,false,,196,327,7,7,http://localhost:8080/course-tracker-api/universities/add,170,0,1
+1764014525779,7,Add Course,400,Bad Request,Load Users 1-97,text,false,,175,325,14,14,http://localhost:8080/course-tracker-api/universities/add,6,0,1
+1764014525841,4,Add Course,400,Bad Request,Load Users 1-99,text,false,,175,337,15,15,http://localhost:8080/course-tracker-api/universities/add,3,0,1
+1764014526005,3,Add Course,400,Bad Request,Load Users 1-104,text,false,,175,331,19,19,http://localhost:8080/course-tracker-api/universities/add,3,0,1
+1764014526074,5,Add Course,400,Bad Request,Load Users 1-106,text,false,,175,335,20,20,http://localhost:8080/course-tracker-api/universities/add,4,0,1
+1764014526041,126,Add Course,500,Internal Server Error,Load Users 1-105,text,false,,196,327,21,21,http://localhost:8080/course-tracker-api/universities/add,126,0,1
+1764014525518,866,Add Course,201,Created,Load Users 1-89,text,true,,184,345,27,27,http://localhost:8080/course-tracker-api/universities/add,866,0,1
+1764014525419,965,Add Course,201,Created,Load Users 1-86,text,true,,184,326,27,27,http://localhost:8080/course-tracker-api/universities/add,965,0,1
+1764014525584,801,Add Course,201,Created,Load Users 1-91,text,true,,184,332,27,27,http://localhost:8080/course-tracker-api/universities/add,800,0,1
+1764014525615,769,Add Course,201,Created,Load Users 1-92,text,true,,184,334,27,27,http://localhost:8080/course-tracker-api/universities/add,769,0,1
+1764014525219,1165,Add Course,201,Created,Load Users 1-80,text,true,,184,327,27,27,http://localhost:8080/course-tracker-api/universities/add,1165,0,1
+1764014526107,278,Add Course,201,Created,Load Users 1-107,text,true,,184,326,27,27,http://localhost:8080/course-tracker-api/universities/add,277,0,0
+1764014525813,571,Add Course,201,Created,Load Users 1-98,text,true,,184,335,27,27,http://localhost:8080/course-tracker-api/universities/add,571,0,1
+1764014526236,149,Add Course,201,Created,Load Users 1-111,text,true,,184,325,27,27,http://localhost:8080/course-tracker-api/universities/add,149,0,1
+1764014526171,214,Add Course,201,Created,Load Users 1-109,text,true,,184,331,27,27,http://localhost:8080/course-tracker-api/universities/add,214,0,1
+1764014525651,734,Add Course,201,Created,Load Users 1-93,text,true,,184,336,27,27,http://localhost:8080/course-tracker-api/universities/add,733,0,1
+1764014526137,248,Add Course,201,Created,Load Users 1-108,text,true,,184,340,26,26,http://localhost:8080/course-tracker-api/universities/add,248,0,0
+1764014525485,900,Add Course,201,Created,Load Users 1-88,text,true,,184,331,25,25,http://localhost:8080/course-tracker-api/universities/add,900,0,1
+1764014525552,833,Add Course,201,Created,Load Users 1-90,text,true,,184,325,22,22,http://localhost:8080/course-tracker-api/universities/add,833,0,1
+1764014525748,637,Add Course,201,Created,Load Users 1-96,text,true,,184,331,21,21,http://localhost:8080/course-tracker-api/universities/add,637,0,1
+1764014525288,1097,Add Course,201,Created,Load Users 1-82,text,true,,184,324,24,24,http://localhost:8080/course-tracker-api/universities/add,1097,0,1
+1764014525453,932,Add Course,201,Created,Load Users 1-87,text,true,,184,340,22,22,http://localhost:8080/course-tracker-api/universities/add,932,0,1
+1764014525878,508,Add Course,201,Created,Load Users 1-100,text,true,,184,327,17,17,http://localhost:8080/course-tracker-api/universities/add,508,0,1
+1764014525716,670,Add Course,201,Created,Load Users 1-95,text,true,,184,330,17,17,http://localhost:8080/course-tracker-api/universities/add,670,0,1
+1764014525681,705,Add Course,201,Created,Load Users 1-94,text,true,,184,345,17,17,http://localhost:8080/course-tracker-api/universities/add,705,0,1
+1764014525908,478,Add Course,201,Created,Load Users 1-101,text,true,,184,327,17,17,http://localhost:8080/course-tracker-api/universities/add,478,0,1
+1764014525941,445,Add Course,201,Created,Load Users 1-102,text,true,,184,331,15,15,http://localhost:8080/course-tracker-api/universities/add,445,0,1
+1764014525975,411,Add Course,201,Created,Load Users 1-103,text,true,,184,324,15,15,http://localhost:8080/course-tracker-api/universities/add,411,0,0
+1764014526468,9,Add Course,400,Bad Request,Load Users 1-118,text,false,,175,325,8,8,http://localhost:8080/course-tracker-api/universities/add,8,0,2
+1764014526537,7,Add Course,400,Bad Request,Load Users 1-120,text,false,,175,337,9,9,http://localhost:8080/course-tracker-api/universities/add,7,0,3
+1764014526699,5,Add Course,400,Bad Request,Load Users 1-125,text,false,,175,331,13,13,http://localhost:8080/course-tracker-api/universities/add,5,0,2
+1764014526769,5,Add Course,400,Bad Request,Load Users 1-127,text,false,,175,335,14,14,http://localhost:8080/course-tracker-api/universities/add,5,0,2
+1764014526737,128,Add Course,500,Internal Server Error,Load Users 1-126,text,false,,196,327,16,16,http://localhost:8080/course-tracker-api/universities/add,128,0,2
+1764014527160,4,Add Course,400,Bad Request,Load Users 1-139,text,false,,175,325,24,24,http://localhost:8080/course-tracker-api/universities/add,4,0,2
+1764014527226,6,Add Course,400,Bad Request,Load Users 1-141,text,false,,175,337,25,25,http://localhost:8080/course-tracker-api/universities/add,6,0,1
+1764014527390,4,Add Course,400,Bad Request,Load Users 1-146,text,false,,175,331,29,29,http://localhost:8080/course-tracker-api/universities/add,4,0,1
+1764014527466,14,Add Course,400,Bad Request,Load Users 1-148,text,false,,175,335,30,30,http://localhost:8080/course-tracker-api/universities/add,13,0,3
+1764014526337,1155,Add Course,201,Created,Load Users 1-114,text,true,,184,336,29,29,http://localhost:8080/course-tracker-api/universities/add,1154,0,2
+1764014527327,165,Add Course,201,Created,Load Users 1-144,text,true,,184,331,29,29,http://localhost:8080/course-tracker-api/universities/add,164,0,1
+1764014526832,660,Add Course,201,Created,Load Users 1-129,text,true,,184,340,29,29,http://localhost:8080/course-tracker-api/universities/add,660,0,2
+1764014526632,861,Add Course,201,Created,Load Users 1-123,text,true,,184,331,29,29,http://localhost:8080/course-tracker-api/universities/add,861,0,1
+1764014526368,1131,Add Course,201,Created,Load Users 1-115,text,true,,184,345,26,26,http://localhost:8080/course-tracker-api/universities/add,1130,0,1
+1764014526302,1200,Add Course,201,Created,Load Users 1-113,text,true,,184,334,25,25,http://localhost:8080/course-tracker-api/universities/add,1199,0,1
+1764014527063,439,Add Course,201,Created,Load Users 1-136,text,true,,184,345,25,25,http://localhost:8080/course-tracker-api/universities/add,439,0,2
+1764014526799,704,Add Course,201,Created,Load Users 1-128,text,true,,184,326,25,25,http://localhost:8080/course-tracker-api/universities/add,703,0,2
+1764014526964,542,Add Course,201,Created,Load Users 1-133,text,true,,184,332,22,22,http://localhost:8080/course-tracker-api/universities/add,541,0,2
+1764014526599,907,Add Course,201,Created,Load Users 1-122,text,true,,184,327,22,22,http://localhost:8080/course-tracker-api/universities/add,907,0,2
+1764014527294,212,Add Course,201,Created,Load Users 1-143,text,true,,184,327,22,22,http://localhost:8080/course-tracker-api/universities/add,212,0,10
+1764014526666,841,Add Course,201,Created,Load Users 1-124,text,true,,184,324,22,22,http://localhost:8080/course-tracker-api/universities/add,840,0,2
+1764014527197,309,Add Course,201,Created,Load Users 1-140,text,true,,184,335,22,22,http://localhost:8080/course-tracker-api/universities/add,309,0,1
+1764014526202,1305,Add Course,201,Created,Load Users 1-110,text,true,,184,345,21,21,http://localhost:8080/course-tracker-api/universities/add,1305,0,1
+1764014526864,644,Add Course,201,Created,Load Users 1-130,text,true,,184,331,20,20,http://localhost:8080/course-tracker-api/universities/add,643,0,2
+1764014526501,1008,Add Course,201,Created,Load Users 1-119,text,true,,184,335,17,17,http://localhost:8080/course-tracker-api/universities/add,1007,0,2
+1764014526566,943,Add Course,201,Created,Load Users 1-121,text,true,,184,327,14,14,http://localhost:8080/course-tracker-api/universities/add,943,0,2
+1764014526897,613,Add Course,201,Created,Load Users 1-131,text,true,,184,345,14,14,http://localhost:8080/course-tracker-api/universities/add,612,0,3
+1764014527030,480,Add Course,201,Created,Load Users 1-135,text,true,,184,336,14,14,http://localhost:8080/course-tracker-api/universities/add,479,0,2
+1764014526271,1238,Add Course,201,Created,Load Users 1-112,text,true,,184,332,14,14,http://localhost:8080/course-tracker-api/universities/add,1238,0,1
+1764014526403,1106,Add Course,201,Created,Load Users 1-116,text,true,,184,330,14,14,http://localhost:8080/course-tracker-api/universities/add,1106,0,1
+1764014527093,418,Add Course,201,Created,Load Users 1-137,text,true,,184,330,11,11,http://localhost:8080/course-tracker-api/universities/add,418,0,2
+1764014526438,1074,Add Course,201,Created,Load Users 1-117,text,true,,184,331,11,11,http://localhost:8080/course-tracker-api/universities/add,1073,0,3
+1764014527127,385,Add Course,201,Created,Load Users 1-138,text,true,,184,331,11,11,http://localhost:8080/course-tracker-api/universities/add,384,0,1
+1764014526996,518,Add Course,201,Created,Load Users 1-134,text,true,,184,334,6,6,http://localhost:8080/course-tracker-api/universities/add,517,0,2
+1764014526931,584,Add Course,201,Created,Load Users 1-132,text,true,,184,325,5,5,http://localhost:8080/course-tracker-api/universities/add,584,0,1
+1764014527262,253,Add Course,201,Created,Load Users 1-142,text,true,,184,327,5,5,http://localhost:8080/course-tracker-api/universities/add,252,0,1
+1764014527427,135,Add Course,500,Internal Server Error,Load Users 1-147,text,false,,196,327,5,5,http://localhost:8080/course-tracker-api/universities/add,135,0,3
+1764014527840,4,Add Course,400,Bad Request,Load Users 1-160,text,false,,175,325,13,13,http://localhost:8080/course-tracker-api/universities/add,4,0,1
+1764014527907,6,Add Course,400,Bad Request,Load Users 1-162,text,false,,175,337,14,14,http://localhost:8080/course-tracker-api/universities/add,5,0,2
+1764014528068,5,Add Course,400,Bad Request,Load Users 1-167,text,false,,175,331,18,18,http://localhost:8080/course-tracker-api/universities/add,5,0,2
+1764014528134,4,Add Course,400,Bad Request,Load Users 1-169,text,false,,175,335,19,19,http://localhost:8080/course-tracker-api/universities/add,4,0,1
+1764014528103,124,Add Course,500,Internal Server Error,Load Users 1-168,text,false,,196,327,20,20,http://localhost:8080/course-tracker-api/universities/add,123,0,1
+1764014528533,4,Add Course,400,Bad Request,Load Users 1-181,text,false,,175,325,29,29,http://localhost:8080/course-tracker-api/universities/add,4,0,1
+1764014527359,1204,Add Course,201,Created,Load Users 1-145,text,true,,184,324,28,28,http://localhost:8080/course-tracker-api/universities/add,1204,0,2
+1764014527740,823,Add Course,201,Created,Load Users 1-157,text,true,,184,345,28,28,http://localhost:8080/course-tracker-api/universities/add,823,0,2
+1764014527592,971,Add Course,201,Created,Load Users 1-152,text,true,,184,345,28,28,http://localhost:8080/course-tracker-api/universities/add,971,0,1
+1764014527525,1038,Add Course,201,Created,Load Users 1-150,text,true,,184,340,28,28,http://localhost:8080/course-tracker-api/universities/add,1038,0,2
+1764014528169,394,Add Course,201,Created,Load Users 1-170,text,true,,184,326,28,28,http://localhost:8080/course-tracker-api/universities/add,394,0,1
+1764014527940,623,Add Course,201,Created,Load Users 1-163,text,true,,184,327,28,28,http://localhost:8080/course-tracker-api/universities/add,623,0,1
+1764014528432,131,Add Course,201,Created,Load Users 1-178,text,true,,184,345,28,28,http://localhost:8080/course-tracker-api/universities/add,131,0,1
+1764014528203,360,Add Course,201,Created,Load Users 1-171,text,true,,184,340,28,28,http://localhost:8080/course-tracker-api/universities/add,360,0,1
+1764014527690,873,Add Course,201,Created,Load Users 1-155,text,true,,184,334,28,28,http://localhost:8080/course-tracker-api/universities/add,873,0,2
+1764014527498,1065,Add Course,201,Created,Load Users 1-149,text,true,,184,326,28,28,http://localhost:8080/course-tracker-api/universities/add,1065,0,6
+1764014527972,591,Add Course,201,Created,Load Users 1-164,text,true,,184,327,28,28,http://localhost:8080/course-tracker-api/universities/add,591,0,2
+1764014527557,1006,Add Course,201,Created,Load Users 1-151,text,true,,184,331,28,28,http://localhost:8080/course-tracker-api/universities/add,1006,0,1
+1764014528006,557,Add Course,201,Created,Load Users 1-165,text,true,,184,331,28,28,http://localhost:8080/course-tracker-api/universities/add,557,0,1
+1764014527704,861,Add Course,201,Created,Load Users 1-156,text,true,,184,336,16,16,http://localhost:8080/course-tracker-api/universities/add,861,0,2
+1764014527808,757,Add Course,201,Created,Load Users 1-159,text,true,,184,331,16,16,http://localhost:8080/course-tracker-api/universities/add,757,0,1
+1764014527658,908,Add Course,201,Created,Load Users 1-154,text,true,,184,332,16,16,http://localhost:8080/course-tracker-api/universities/add,907,0,1
+1764014527622,944,Add Course,201,Created,Load Users 1-153,text,true,,184,325,16,16,http://localhost:8080/course-tracker-api/universities/add,943,0,2
+1764014527873,693,Add Course,201,Created,Load Users 1-161,text,true,,184,335,16,16,http://localhost:8080/course-tracker-api/universities/add,693,0,2
+1764014528300,266,Add Course,201,Created,Load Users 1-174,text,true,,184,325,13,13,http://localhost:8080/course-tracker-api/universities/add,266,0,1
+1764014528268,298,Add Course,201,Created,Load Users 1-173,text,true,,184,345,11,11,http://localhost:8080/course-tracker-api/universities/add,298,0,1
+1764014528401,166,Add Course,201,Created,Load Users 1-177,text,true,,184,336,9,9,http://localhost:8080/course-tracker-api/universities/add,166,0,1
+1764014528234,333,Add Course,201,Created,Load Users 1-172,text,true,,184,331,9,9,http://localhost:8080/course-tracker-api/universities/add,333,0,2
+1764014528035,532,Add Course,201,Created,Load Users 1-166,text,true,,184,324,9,9,http://localhost:8080/course-tracker-api/universities/add,532,0,1
+1764014527775,792,Add Course,201,Created,Load Users 1-158,text,true,,184,330,9,9,http://localhost:8080/course-tracker-api/universities/add,792,0,2
+1764014528334,234,Add Course,201,Created,Load Users 1-175,text,true,,184,332,9,9,http://localhost:8080/course-tracker-api/universities/add,233,0,1
+1764014528598,5,Add Course,400,Bad Request,Load Users 1-183,text,false,,175,337,5,5,http://localhost:8080/course-tracker-api/universities/add,5,0,1
+1764014528764,4,Add Course,400,Bad Request,Load Users 1-188,text,false,,175,331,9,9,http://localhost:8080/course-tracker-api/universities/add,4,0,1
+1764014528831,4,Add Course,400,Bad Request,Load Users 1-190,text,false,,175,335,10,10,http://localhost:8080/course-tracker-api/universities/add,3,0,1
+1764014528805,127,Add Course,500,Internal Server Error,Load Users 1-189,text,false,,196,327,12,12,http://localhost:8080/course-tracker-api/universities/add,127,0,1
+1764014529225,4,Add Course,400,Bad Request,Load Users 1-202,text,false,,175,325,20,20,http://localhost:8080/course-tracker-api/universities/add,4,0,1
+1764014529290,4,Add Course,400,Bad Request,Load Users 1-204,text,false,,175,337,21,21,http://localhost:8080/course-tracker-api/universities/add,4,0,1
+1764014529455,4,Add Course,400,Bad Request,Load Users 1-209,text,false,,175,331,25,25,http://localhost:8080/course-tracker-api/universities/add,3,0,1
+1764014529523,4,Add Course,400,Bad Request,Load Users 1-211,text,false,,175,335,26,26,http://localhost:8080/course-tracker-api/universities/add,4,0,1
+1764014528464,1128,Add Course,201,Created,Load Users 1-179,text,true,,184,330,27,27,http://localhost:8080/course-tracker-api/universities/add,1128,0,1
+1764014528632,960,Add Course,201,Created,Load Users 1-184,text,true,,184,327,27,27,http://localhost:8080/course-tracker-api/universities/add,960,0,1
+1764014528666,926,Add Course,201,Created,Load Users 1-185,text,true,,184,327,27,27,http://localhost:8080/course-tracker-api/universities/add,926,0,1
+1764014528568,1025,Add Course,201,Created,Load Users 1-182,text,true,,184,335,27,27,http://localhost:8080/course-tracker-api/universities/add,1024,0,3
+1764014529359,234,Add Course,201,Created,Load Users 1-206,text,true,,184,327,27,27,http://localhost:8080/course-tracker-api/universities/add,233,0,2
+1764014529029,563,Add Course,201,Created,Load Users 1-196,text,true,,184,332,27,27,http://localhost:8080/course-tracker-api/universities/add,563,0,2
+1764014529096,497,Add Course,201,Created,Load Users 1-198,text,true,,184,336,27,27,http://localhost:8080/course-tracker-api/universities/add,497,0,3
+1764014529193,399,Add Course,201,Created,Load Users 1-201,text,true,,184,331,27,27,http://localhost:8080/course-tracker-api/universities/add,399,0,1
+1764014528996,597,Add Course,201,Created,Load Users 1-195,text,true,,184,325,27,27,http://localhost:8080/course-tracker-api/universities/add,596,0,2
+1764014528860,733,Add Course,201,Created,Load Users 1-191,text,true,,184,326,23,23,http://localhost:8080/course-tracker-api/universities/add,733,0,1
+1764014528928,666,Add Course,201,Created,Load Users 1-193,text,true,,184,331,21,21,http://localhost:8080/course-tracker-api/universities/add,666,0,1
+1764014528697,898,Add Course,201,Created,Load Users 1-186,text,true,,184,331,16,16,http://localhost:8080/course-tracker-api/universities/add,897,0,1
+1764014528499,1096,Add Course,201,Created,Load Users 1-180,text,true,,184,331,15,15,http://localhost:8080/course-tracker-api/universities/add,1096,0,2
+1764014529390,205,Add Course,201,Created,Load Users 1-207,text,true,,184,331,15,15,http://localhost:8080/course-tracker-api/universities/add,205,0,2
+1764014528366,1229,Add Course,201,Created,Load Users 1-176,text,true,,184,334,15,15,http://localhost:8080/course-tracker-api/universities/add,1229,0,1
+1764014529128,467,Add Course,201,Created,Load Users 1-199,text,true,,184,345,15,15,http://localhost:8080/course-tracker-api/universities/add,467,0,1
+1764014529061,535,Add Course,201,Created,Load Users 1-197,text,true,,184,334,15,15,http://localhost:8080/course-tracker-api/universities/add,534,0,2
+1764014529158,438,Add Course,201,Created,Load Users 1-200,text,true,,184,330,15,15,http://localhost:8080/course-tracker-api/universities/add,437,0,2
+1764014528896,700,Add Course,201,Created,Load Users 1-192,text,true,,184,340,13,13,http://localhost:8080/course-tracker-api/universities/add,700,0,1
+1764014529323,275,Add Course,201,Created,Load Users 1-205,text,true,,184,327,8,8,http://localhost:8080/course-tracker-api/universities/add,275,0,2
+1764014528965,633,Add Course,201,Created,Load Users 1-194,text,true,,184,345,8,8,http://localhost:8080/course-tracker-api/universities/add,633,0,3
+1764014529259,339,Add Course,201,Created,Load Users 1-203,text,true,,184,335,8,8,http://localhost:8080/course-tracker-api/universities/add,339,0,1
+1764014528732,866,Add Course,201,Created,Load Users 1-187,text,true,,184,324,8,8,http://localhost:8080/course-tracker-api/universities/add,866,0,1
+1764014529489,165,Add Course,500,Internal Server Error,Load Users 1-210,text,false,,196,327,5,5,http://localhost:8080/course-tracker-api/universities/add,164,0,2
+1764014529914,3,Add Course,400,Bad Request,Load Users 1-223,text,false,,175,325,13,13,http://localhost:8080/course-tracker-api/universities/add,3,0,1
+1764014529975,4,Add Course,400,Bad Request,Load Users 1-225,text,false,,175,337,14,14,http://localhost:8080/course-tracker-api/universities/add,3,0,0
+1764014530143,3,Add Course,400,Bad Request,Load Users 1-230,text,false,,175,331,18,18,http://localhost:8080/course-tracker-api/universities/add,3,0,1
+1764014530206,3,Add Course,400,Bad Request,Load Users 1-232,text,false,,175,335,19,19,http://localhost:8080/course-tracker-api/universities/add,2,0,1
+1764014530174,129,Add Course,500,Internal Server Error,Load Users 1-231,text,false,,196,327,20,20,http://localhost:8080/course-tracker-api/universities/add,128,0,1
+1764014530607,4,Add Course,400,Bad Request,Load Users 1-244,text,false,,175,325,29,29,http://localhost:8080/course-tracker-api/universities/add,4,0,1
+1764014530669,5,Add Course,400,Bad Request,Load Users 1-246,text,false,,175,337,30,30,http://localhost:8080/course-tracker-api/universities/add,5,0,1
+1764014529555,1137,Add Course,201,Created,Load Users 1-212,text,true,,184,326,29,29,http://localhost:8080/course-tracker-api/universities/add,1136,0,1
+1764014529682,1011,Add Course,201,Created,Load Users 1-216,text,true,,184,325,28,28,http://localhost:8080/course-tracker-api/universities/add,1010,0,1
+1764014529586,1109,Add Course,201,Created,Load Users 1-213,text,true,,184,340,27,27,http://localhost:8080/course-tracker-api/universities/add,1109,0,1
+1764014529657,1039,Add Course,201,Created,Load Users 1-215,text,true,,184,345,27,27,http://localhost:8080/course-tracker-api/universities/add,1038,0,2
+1764014529820,876,Add Course,201,Created,Load Users 1-220,text,true,,184,345,27,27,http://localhost:8080/course-tracker-api/universities/add,875,0,1
+1764014529714,982,Add Course,201,Created,Load Users 1-217,text,true,,184,332,27,27,http://localhost:8080/course-tracker-api/universities/add,981,0,2
+1764014530468,230,Add Course,201,Created,Load Users 1-240,text,true,,184,336,23,23,http://localhost:8080/course-tracker-api/universities/add,230,0,1
+1764014530236,462,Add Course,201,Created,Load Users 1-233,text,true,,184,326,23,23,http://localhost:8080/course-tracker-api/universities/add,462,0,1
+1764014529774,926,Add Course,201,Created,Load Users 1-219,text,true,,184,336,21,21,http://localhost:8080/course-tracker-api/universities/add,925,0,1
+1764014530113,587,Add Course,201,Created,Load Users 1-229,text,true,,184,324,21,21,http://localhost:8080/course-tracker-api/universities/add,586,0,1
+1764014529423,1277,Add Course,201,Created,Load Users 1-208,text,true,,184,324,22,22,http://localhost:8080/course-tracker-api/universities/add,1277,0,2
+1764014530375,327,Add Course,201,Created,Load Users 1-237,text,true,,184,325,19,19,http://localhost:8080/course-tracker-api/universities/add,327,0,2
+1764014530282,421,Add Course,201,Created,Load Users 1-234,text,true,,184,340,19,19,http://localhost:8080/course-tracker-api/universities/add,420,0,1
+1764014529744,960,Add Course,201,Created,Load Users 1-218,text,true,,184,334,17,17,http://localhost:8080/course-tracker-api/universities/add,960,0,1
+1764014530051,653,Add Course,201,Created,Load Users 1-227,text,true,,184,327,17,17,http://localhost:8080/course-tracker-api/universities/add,653,0,1
+1764014530005,701,Add Course,201,Created,Load Users 1-226,text,true,,184,327,15,15,http://localhost:8080/course-tracker-api/universities/add,701,0,2
+1764014530082,624,Add Course,201,Created,Load Users 1-228,text,true,,184,331,15,15,http://localhost:8080/course-tracker-api/universities/add,624,0,1
+1764014529620,1086,Add Course,201,Created,Load Users 1-214,text,true,,184,331,15,15,http://localhost:8080/course-tracker-api/universities/add,1086,0,1
+1764014530313,393,Add Course,201,Created,Load Users 1-235,text,true,,184,331,15,15,http://localhost:8080/course-tracker-api/universities/add,393,0,0
+1764014530546,160,Add Course,201,Created,Load Users 1-242,text,true,,184,330,15,15,http://localhost:8080/course-tracker-api/universities/add,160,0,1
+1764014529883,824,Add Course,201,Created,Load Users 1-222,text,true,,184,331,14,14,http://localhost:8080/course-tracker-api/universities/add,824,0,1
+1764014529944,763,Add Course,201,Created,Load Users 1-224,text,true,,184,335,13,13,http://localhost:8080/course-tracker-api/universities/add,763,0,1
+1764014530499,208,Add Course,201,Created,Load Users 1-241,text,true,,184,345,11,11,http://localhost:8080/course-tracker-api/universities/add,208,0,1
+1764014529851,857,Add Course,201,Created,Load Users 1-221,text,true,,184,330,11,11,http://localhost:8080/course-tracker-api/universities/add,856,0,1
+1764014530838,4,Add Course,400,Bad Request,Load Users 1-251,text,false,,175,331,10,10,http://localhost:8080/course-tracker-api/universities/add,4,0,1
+1764014530901,6,Add Course,400,Bad Request,Load Users 1-253,text,false,,175,335,11,11,http://localhost:8080/course-tracker-api/universities/add,5,0,2
+1764014530869,131,Add Course,500,Internal Server Error,Load Users 1-252,text,false,,196,327,13,13,http://localhost:8080/course-tracker-api/universities/add,131,0,1
+1764014531287,5,Add Course,400,Bad Request,Load Users 1-265,text,false,,175,325,21,21,http://localhost:8080/course-tracker-api/universities/add,4,0,2
+1764014531364,3,Add Course,400,Bad Request,Load Users 1-267,text,false,,175,337,22,22,http://localhost:8080/course-tracker-api/universities/add,3,0,1
+1764014531517,3,Add Course,400,Bad Request,Load Users 1-272,text,false,,175,331,26,26,http://localhost:8080/course-tracker-api/universities/add,3,0,1
+1764014531580,3,Add Course,400,Bad Request,Load Users 1-274,text,false,,175,335,27,27,http://localhost:8080/course-tracker-api/universities/add,3,0,1
+1764014531548,133,Add Course,500,Internal Server Error,Load Users 1-273,text,false,,196,327,28,28,http://localhost:8080/course-tracker-api/universities/add,133,0,1
+1764014530344,1351,Add Course,201,Created,Load Users 1-236,text,true,,184,345,28,28,http://localhost:8080/course-tracker-api/universities/add,1351,0,1
+1764014531425,271,Add Course,201,Created,Load Users 1-269,text,true,,184,327,28,28,http://localhost:8080/course-tracker-api/universities/add,270,0,1
+1764014530732,964,Add Course,201,Created,Load Users 1-248,text,true,,184,327,28,28,http://localhost:8080/course-tracker-api/universities/add,964,0,1
+1764014530577,1119,Add Course,201,Created,Load Users 1-243,text,true,,184,331,28,28,http://localhost:8080/course-tracker-api/universities/add,1118,0,2
+1764014530406,1291,Add Course,201,Created,Load Users 1-238,text,true,,184,332,26,26,http://localhost:8080/course-tracker-api/universities/add,1290,0,2
+1764014530932,765,Add Course,201,Created,Load Users 1-254,text,true,,184,326,26,26,http://localhost:8080/course-tracker-api/universities/add,764,0,1
+1764014530762,935,Add Course,201,Created,Load Users 1-249,text,true,,184,331,26,26,http://localhost:8080/course-tracker-api/universities/add,935,0,2
+1764014531132,569,Add Course,201,Created,Load Users 1-260,text,true,,184,334,21,21,http://localhost:8080/course-tracker-api/universities/add,568,0,1
+1764014531025,676,Add Course,201,Created,Load Users 1-257,text,true,,184,345,21,21,http://localhost:8080/course-tracker-api/universities/add,675,0,1
+1764014530994,707,Add Course,201,Created,Load Users 1-256,text,true,,184,331,21,21,http://localhost:8080/course-tracker-api/universities/add,706,0,3
+1764014531456,245,Add Course,201,Created,Load Users 1-270,text,true,,184,331,21,21,http://localhost:8080/course-tracker-api/universities/add,244,0,1
+1764014531199,502,Add Course,201,Created,Load Users 1-262,text,true,,184,345,21,21,http://localhost:8080/course-tracker-api/universities/add,501,0,3
+1764014530637,1066,Add Course,201,Created,Load Users 1-245,text,true,,184,335,20,20,http://localhost:8080/course-tracker-api/universities/add,1065,0,1
+1764014531395,308,Add Course,201,Created,Load Users 1-268,text,true,,184,327,19,19,http://localhost:8080/course-tracker-api/universities/add,308,0,1
+1764014530702,1001,Add Course,201,Created,Load Users 1-247,text,true,,184,327,19,19,http://localhost:8080/course-tracker-api/universities/add,1001,0,2
+1764014531318,385,Add Course,201,Created,Load Users 1-266,text,true,,184,335,19,19,http://localhost:8080/course-tracker-api/universities/add,385,0,1
+1764014531257,446,Add Course,201,Created,Load Users 1-264,text,true,,184,331,19,19,http://localhost:8080/course-tracker-api/universities/add,446,0,2
+1764014531487,219,Add Course,201,Created,Load Users 1-271,text,true,,184,324,11,11,http://localhost:8080/course-tracker-api/universities/add,219,0,0
+1764014531102,605,Add Course,201,Created,Load Users 1-259,text,true,,184,332,11,11,http://localhost:8080/course-tracker-api/universities/add,605,0,1
+1764014531163,545,Add Course,201,Created,Load Users 1-261,text,true,,184,336,11,11,http://localhost:8080/course-tracker-api/universities/add,544,0,2
+1764014531074,633,Add Course,201,Created,Load Users 1-258,text,true,,184,325,11,11,http://localhost:8080/course-tracker-api/universities/add,633,0,3
+1764014530963,745,Add Course,201,Created,Load Users 1-255,text,true,,184,340,10,10,http://localhost:8080/course-tracker-api/universities/add,744,0,1
+1764014531226,482,Add Course,201,Created,Load Users 1-263,text,true,,184,330,10,10,http://localhost:8080/course-tracker-api/universities/add,482,0,2
+1764014530807,901,Add Course,201,Created,Load Users 1-250,text,true,,184,324,10,10,http://localhost:8080/course-tracker-api/universities/add,901,0,2
+1764014530437,1273,Add Course,201,Created,Load Users 1-239,text,true,,184,334,4,4,http://localhost:8080/course-tracker-api/universities/add,1272,0,1
+1764014531982,7,Add Course,400,Bad Request,Load Users 1-286,text,false,,175,325,12,12,http://localhost:8080/course-tracker-api/universities/add,6,0,2
+1764014532044,4,Add Course,400,Bad Request,Load Users 1-288,text,false,,175,337,13,13,http://localhost:8080/course-tracker-api/universities/add,4,0,1
+1764014532212,4,Add Course,400,Bad Request,Load Users 1-293,text,false,,175,331,17,17,http://localhost:8080/course-tracker-api/universities/add,4,0,1
+1764014532274,5,Add Course,400,Bad Request,Load Users 1-295,text,false,,175,335,18,18,http://localhost:8080/course-tracker-api/universities/add,5,0,1
+1764014532243,127,Add Course,500,Internal Server Error,Load Users 1-294,text,false,,196,327,20,20,http://localhost:8080/course-tracker-api/universities/add,127,0,1
+1764014532305,495,Add Course,201,Created,Load Users 1-296,text,true,,184,326,21,21,http://localhost:8080/course-tracker-api/universities/add,495,0,1
+1764014531657,1143,Add Course,201,Created,Load Users 1-276,text,true,,184,340,21,21,http://localhost:8080/course-tracker-api/universities/add,1143,0,2
+1764014532074,726,Add Course,201,Created,Load Users 1-289,text,true,,184,327,21,21,http://localhost:8080/course-tracker-api/universities/add,726,0,1
+1764014532105,695,Add Course,201,Created,Load Users 1-290,text,true,,184,327,21,21,http://localhost:8080/course-tracker-api/universities/add,695,0,1
+1764014531689,1111,Add Course,201,Created,Load Users 1-277,text,true,,184,331,21,21,http://localhost:8080/course-tracker-api/universities/add,1111,0,15
+1764014531812,988,Add Course,201,Created,Load Users 1-281,text,true,,184,334,21,21,http://localhost:8080/course-tracker-api/universities/add,988,0,1
+1764014531844,956,Add Course,201,Created,Load Users 1-282,text,true,,184,336,21,21,http://localhost:8080/course-tracker-api/universities/add,956,0,1
+1764014532337,464,Add Course,201,Created,Load Users 1-297,text,true,,184,340,19,19,http://localhost:8080/course-tracker-api/universities/add,464,0,1
+1764014532368,433,Add Course,201,Created,Load Users 1-298,text,true,,184,331,18,18,http://localhost:8080/course-tracker-api/universities/add,433,0,1
+1764014531751,1050,Add Course,201,Created,Load Users 1-279,text,true,,184,325,19,19,http://localhost:8080/course-tracker-api/universities/add,1050,0,2
+1764014531722,1079,Add Course,201,Created,Load Users 1-278,text,true,,184,345,19,19,http://localhost:8080/course-tracker-api/universities/add,1079,0,2
+1764014532135,666,Add Course,201,Created,Load Users 1-291,text,true,,184,331,17,17,http://localhost:8080/course-tracker-api/universities/add,666,0,1
+1764014531874,928,Add Course,201,Created,Load Users 1-283,text,true,,184,345,11,11,http://localhost:8080/course-tracker-api/universities/add,927,0,1
+1764014532399,403,Add Course,201,Created,Load Users 1-299,text,true,,184,345,9,9,http://localhost:8080/course-tracker-api/universities/add,403,0,1
+1764014531781,1021,Add Course,201,Created,Load Users 1-280,text,true,,184,332,7,7,http://localhost:8080/course-tracker-api/universities/add,1021,0,1
+1764014531951,851,Add Course,201,Created,Load Users 1-285,text,true,,184,331,7,7,http://localhost:8080/course-tracker-api/universities/add,851,0,1
+1764014532429,373,Add Course,201,Created,Load Users 1-300,text,true,,184,325,7,7,http://localhost:8080/course-tracker-api/universities/add,373,0,1
+1764014531627,1175,Add Course,201,Created,Load Users 1-275,text,true,,184,326,7,7,http://localhost:8080/course-tracker-api/universities/add,1175,0,3
+1764014532181,622,Add Course,201,Created,Load Users 1-292,text,true,,184,324,3,3,http://localhost:8080/course-tracker-api/universities/add,621,0,1
+1764014532013,790,Add Course,201,Created,Load Users 1-287,text,true,,184,335,3,3,http://localhost:8080/course-tracker-api/universities/add,789,0,2
+1764014531905,898,Add Course,201,Created,Load Users 1-284,text,true,,184,330,3,3,http://localhost:8080/course-tracker-api/universities/add,898,0,1
